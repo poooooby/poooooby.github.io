@@ -1,0 +1,89 @@
+{
+  "_about": "Pictures and clips the site shows, fetched from each mod's own repo. `src` is a path in that repo (or a full URL). Run `npm run media` after changing this list; the results land in public/media/ and are committed.",
+  "mods": {
+    "national_dex_gen3": {
+      "repo": "poooooby/national_dex_gen3",
+      "items": [
+        { "name": "rotom-catalog", "src": "docs/images/forms/rotom-catalog.png", "alt": "The Rotom Catalog, laid out as a store catalogue" },
+        { "name": "lafurfrou", "src": "docs/images/forms/lafurfrou.png", "alt": "The LaFurfrou magazine of Furfrou trims" },
+        { "name": "machines", "src": "docs/images/vending/machines.png", "alt": "WoobleDex's vending machines in a department store" },
+        { "name": "pokedex", "src": "docs/images/pokedex.png", "alt": "The online WoobleDex Pokédex showing Shaymin's Sky Forme" }
+      ]
+    },
+    "g9-battle-sprites-gen3": {
+      "repo": "poooooby/g9-battle-sprites-gen3",
+      "items": [
+        { "name": "thumb", "src": "https://poooooby.github.io/wooble-mod-index/thumbs/g9-battle-sprites-gen3.png", "alt": "WoobleSpritePack's animated sprites" }
+      ]
+    },
+    "modern_spawns": {
+      "repo": "poooooby/g1r_modern_spawns",
+      "items": [
+        { "name": "spawn-finder", "src": "shots/spawn-finder.png", "alt": "The spawn finder: where Sandshrew lives in Emerald for the seed WOOBLE" },
+        { "name": "thumb", "src": "https://poooooby.github.io/wooble-mod-index/thumbs/modern_spawns.png", "alt": "WoobleSpawns" }
+      ]
+    },
+    "gen3-hd-sprites": {
+      "repo": "poooooby/gen3-hd-sprites",
+      "items": [
+        { "name": "battle-3d", "src": "docs/battle-3d.png", "alt": "A 3D battle in Littleroot Town: Blaziken faces a wild Treecko" },
+        { "name": "ws-blur", "src": "docs/ws-blur.png", "alt": "A battle filling a widescreen window" }
+      ]
+    },
+    "wilds_of_hoenn": {
+      "repo": "poooooby/wilds-of-hoenn",
+      "items": [
+        { "name": "life", "src": "imgs/wohlife.gif", "alt": "Wild Pokémon roaming the overworld" },
+        { "name": "battle", "src": "imgs/wohbattle.gif", "alt": "A partner Pokémon battling a wild Pokémon in the overworld" },
+        { "name": "forage", "src": "imgs/wohforage.gif", "alt": "A partner Pokémon digging up an item" },
+        { "name": "play", "src": "imgs/wohplay.gif", "alt": "Playing with the partner Pokémon" }
+      ]
+    },
+    "vivid_worlds_og": {
+      "repo": "poooooby/vivid-worlds-og",
+      "items": [
+        { "name": "interact", "src": "imgs/VWOG-Interact.webp", "alt": "Talking to a partner Pokémon in Kanto" },
+        { "name": "fight", "src": "imgs/VWOG-Fight.webp", "alt": "A partner Pokémon fighting a wild one" },
+        { "name": "forage", "src": "imgs/VWOG-Forage.webp", "alt": "A partner Pokémon foraging for treasure" }
+      ]
+    },
+    "max_raids": {
+      "repo": "poooooby/max-raids",
+      "items": [
+        { "name": "den-intro", "src": "assets/gdenintro.gif", "alt": "Entering a Max Raid den" },
+        { "name": "den-battle", "src": "assets/gdenatflow.gif", "alt": "A Max Raid battle in 3D" },
+        { "name": "pillars", "src": "assets/gpillars.png", "alt": "Red and purple beams rising from dens" },
+        { "name": "gym", "src": "assets/gdmaxgym.png", "alt": "Dynamaxing in a Gym battle" }
+      ]
+    },
+    "woob_os": {
+      "repo": "poooooby/woob_os",
+      "items": [
+        { "name": "boxes", "src": "docs/screenshots/boxes.png", "alt": "WoobOS Boxes app" },
+        { "name": "gps-map", "src": "docs/screenshots/gps-map.png", "alt": "A route traced on WoobOS's 3D map" },
+        { "name": "pokecenter", "src": "docs/screenshots/pokecenter.png", "alt": "The nurse at her counter in the Pokémon Center" },
+        { "name": "pokedex", "src": "docs/screenshots/pokedex.png", "alt": "WoobOS's rebuilt Pokédex" }
+      ]
+    },
+    "play_nav": {
+      "repo": "poooooby/PlayNav",
+      "items": [
+        { "name": "banner", "src": "imgs/npbanner.png", "alt": "NaviPlay" },
+        { "name": "regimen", "src": "imgs/stregimen.gif", "alt": "A Super Training regimen in the 3D stadium" },
+        { "name": "petting", "src": "imgs/petting.gif", "alt": "Petting a Pokémon in Pokémon-Amie" }
+      ]
+    },
+    "TERRARIUM": {
+      "repo": "poooooby/Terrarium",
+      "items": [
+        { "name": "banner", "src": "imgs/banner.webp", "alt": "Kanto as a 3D diorama under glass" }
+      ]
+    },
+    "cleaner_mod_options": {
+      "repo": "poooooby/cleaner-mod-options",
+      "items": [
+        { "name": "thumb", "src": "https://poooooby.github.io/wooble-mod-index/thumbs/cleaner_mod_options.png", "alt": "Cleaner Mod Options" }
+      ]
+    }
+  }
+}

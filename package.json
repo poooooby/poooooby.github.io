@@ -1,0 +1,17 @@
+{
+  "name": "wooble-mods",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "media": "node scripts/media.mjs"
+  },
+  "dependencies": {
+    "astro": "6.4.8"
+  },
+  "devDependencies": {
+    "sharp": "0.34.5"
+  }
+}

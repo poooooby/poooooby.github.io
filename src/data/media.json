@@ -1,0 +1,309 @@
+{
+  "national_dex_gen3": [
+    {
+      "name": "rotom-catalog",
+      "kind": "image",
+      "alt": "The Rotom Catalog, laid out as a store catalogue",
+      "src": "/media/national_dex_gen3/rotom-catalog.webp",
+      "small": "/media/national_dex_gen3/rotom-catalog-sm.webp",
+      "w": 1024,
+      "h": 768
+    },
+    {
+      "name": "lafurfrou",
+      "kind": "image",
+      "alt": "The LaFurfrou magazine of Furfrou trims",
+      "src": "/media/national_dex_gen3/lafurfrou.webp",
+      "small": "/media/national_dex_gen3/lafurfrou-sm.webp",
+      "w": 1024,
+      "h": 768
+    },
+    {
+      "name": "machines",
+      "kind": "image",
+      "alt": "WoobleDex's vending machines in a department store",
+      "src": "/media/national_dex_gen3/machines.webp",
+      "small": "/media/national_dex_gen3/machines-sm.webp",
+      "w": 968,
+      "h": 320
+    },
+    {
+      "name": "pokedex",
+      "kind": "image",
+      "alt": "The online WoobleDex Pokédex showing Shaymin's Sky Forme",
+      "src": "/media/national_dex_gen3/pokedex.webp",
+      "small": "/media/national_dex_gen3/pokedex-sm.webp",
+      "w": 1400,
+      "h": 928
+    }
+  ],
+  "g9-battle-sprites-gen3": [
+    {
+      "name": "thumb",
+      "kind": "image",
+      "alt": "WoobleSpritePack's animated sprites",
+      "src": "/media/g9-battle-sprites-gen3/thumb.webp",
+      "small": "/media/g9-battle-sprites-gen3/thumb-sm.webp",
+      "w": 512,
+      "h": 512
+    }
+  ],
+  "modern_spawns": [
+    {
+      "name": "spawn-finder",
+      "kind": "image",
+      "alt": "The spawn finder: where Sandshrew lives in Emerald for the seed WOOBLE",
+      "src": "/media/modern_spawns/spawn-finder.webp",
+      "small": "/media/modern_spawns/spawn-finder-sm.webp",
+      "w": 1250,
+      "h": 844
+    },
+    {
+      "name": "thumb",
+      "kind": "image",
+      "alt": "WoobleSpawns",
+      "src": "/media/modern_spawns/thumb.webp",
+      "small": "/media/modern_spawns/thumb-sm.webp",
+      "w": 512,
+      "h": 512
+    }
+  ],
+  "gen3-hd-sprites": [
+    {
+      "name": "battle-3d",
+      "kind": "image",
+      "alt": "A 3D battle in Littleroot Town: Blaziken faces a wild Treecko",
+      "src": "/media/gen3-hd-sprites/battle-3d.webp",
+      "small": "/media/gen3-hd-sprites/battle-3d-sm.webp",
+      "w": 1400,
+      "h": 788
+    },
+    {
+      "name": "ws-blur",
+      "kind": "image",
+      "alt": "A battle filling a widescreen window",
+      "src": "/media/gen3-hd-sprites/ws-blur.webp",
+      "small": "/media/gen3-hd-sprites/ws-blur-sm.webp",
+      "w": 1400,
+      "h": 679
+    }
+  ],
+  "wilds_of_hoenn": [
+    {
+      "name": "life",
+      "kind": "video",
+      "alt": "Wild Pokémon roaming the overworld",
+      "video": "/media/wilds_of_hoenn/life.mp4",
+      "poster": "/media/wilds_of_hoenn/life.webp",
+      "small": "/media/wilds_of_hoenn/life-sm.webp",
+      "w": 600,
+      "h": 320,
+      "duration": 31.5
+    },
+    {
+      "name": "battle",
+      "kind": "video",
+      "alt": "A partner Pokémon battling a wild Pokémon in the overworld",
+      "video": "/media/wilds_of_hoenn/battle.mp4",
+      "poster": "/media/wilds_of_hoenn/battle.webp",
+      "small": "/media/wilds_of_hoenn/battle-sm.webp",
+      "w": 600,
+      "h": 320,
+      "duration": 12.1
+    },
+    {
+      "name": "forage",
+      "kind": "video",
+      "alt": "A partner Pokémon digging up an item",
+      "video": "/media/wilds_of_hoenn/forage.mp4",
+      "poster": "/media/wilds_of_hoenn/forage.webp",
+      "small": "/media/wilds_of_hoenn/forage-sm.webp",
+      "w": 600,
+      "h": 320,
+      "duration": 5.2
+    },
+    {
+      "name": "play",
+      "kind": "video",
+      "alt": "Playing with the partner Pokémon",
+      "video": "/media/wilds_of_hoenn/play.mp4",
+      "poster": "/media/wilds_of_hoenn/play.webp",
+      "small": "/media/wilds_of_hoenn/play-sm.webp",
+      "w": 600,
+      "h": 320,
+      "duration": 7.3
+    }
+  ],
+  "vivid_worlds_og": [
+    {
+      "name": "interact",
+      "kind": "video",
+      "alt": "Talking to a partner Pokémon in Kanto",
+      "video": "/media/vivid_worlds_og/interact.mp4",
+      "poster": "/media/vivid_worlds_og/interact.webp",
+      "small": "/media/vivid_worlds_og/interact-sm.webp",
+      "w": 640,
+      "h": 480,
+      "duration": 8
+    },
+    {
+      "name": "fight",
+      "kind": "video",
+      "alt": "A partner Pokémon fighting a wild one",
+      "video": "/media/vivid_worlds_og/fight.mp4",
+      "poster": "/media/vivid_worlds_og/fight.webp",
+      "small": "/media/vivid_worlds_og/fight-sm.webp",
+      "w": 640,
+      "h": 480,
+      "duration": 9.8
+    },
+    {
+      "name": "forage",
+      "kind": "video",
+      "alt": "A partner Pokémon foraging for treasure",
+      "video": "/media/vivid_worlds_og/forage.mp4",
+      "poster": "/media/vivid_worlds_og/forage.webp",
+      "small": "/media/vivid_worlds_og/forage-sm.webp",
+      "w": 640,
+      "h": 480,
+      "duration": 12.5
+    }
+  ],
+  "max_raids": [
+    {
+      "name": "den-intro",
+      "kind": "video",
+      "alt": "Entering a Max Raid den",
+      "video": "/media/max_raids/den-intro.mp4",
+      "poster": "/media/max_raids/den-intro.webp",
+      "small": "/media/max_raids/den-intro-sm.webp",
+      "w": 600,
+      "h": 338,
+      "duration": 6.7
+    },
+    {
+      "name": "den-battle",
+      "kind": "video",
+      "alt": "A Max Raid battle in 3D",
+      "video": "/media/max_raids/den-battle.mp4",
+      "poster": "/media/max_raids/den-battle.webp",
+      "small": "/media/max_raids/den-battle-sm.webp",
+      "w": 600,
+      "h": 338,
+      "duration": 7.5
+    },
+    {
+      "name": "pillars",
+      "kind": "image",
+      "alt": "Red and purple beams rising from dens",
+      "src": "/media/max_raids/pillars.webp",
+      "small": "/media/max_raids/pillars-sm.webp",
+      "w": 1278,
+      "h": 976
+    },
+    {
+      "name": "gym",
+      "kind": "image",
+      "alt": "Dynamaxing in a Gym battle",
+      "src": "/media/max_raids/gym.webp",
+      "small": "/media/max_raids/gym-sm.webp",
+      "w": 1280,
+      "h": 720
+    }
+  ],
+  "woob_os": [
+    {
+      "name": "boxes",
+      "kind": "image",
+      "alt": "WoobOS Boxes app",
+      "src": "/media/woob_os/boxes.webp",
+      "small": "/media/woob_os/boxes-sm.webp",
+      "w": 1024,
+      "h": 768
+    },
+    {
+      "name": "gps-map",
+      "kind": "image",
+      "alt": "A route traced on WoobOS's 3D map",
+      "src": "/media/woob_os/gps-map.webp",
+      "small": "/media/woob_os/gps-map-sm.webp",
+      "w": 1024,
+      "h": 768
+    },
+    {
+      "name": "pokecenter",
+      "kind": "image",
+      "alt": "The nurse at her counter in the Pokémon Center",
+      "src": "/media/woob_os/pokecenter.webp",
+      "small": "/media/woob_os/pokecenter-sm.webp",
+      "w": 1024,
+      "h": 768
+    },
+    {
+      "name": "pokedex",
+      "kind": "image",
+      "alt": "WoobOS's rebuilt Pokédex",
+      "src": "/media/woob_os/pokedex.webp",
+      "small": "/media/woob_os/pokedex-sm.webp",
+      "w": 1024,
+      "h": 768
+    }
+  ],
+  "play_nav": [
+    {
+      "name": "banner",
+      "kind": "image",
+      "alt": "NaviPlay",
+      "src": "/media/play_nav/banner.webp",
+      "small": "/media/play_nav/banner-sm.webp",
+      "w": 838,
+      "h": 193
+    },
+    {
+      "name": "regimen",
+      "kind": "video",
+      "alt": "A Super Training regimen in the 3D stadium",
+      "video": "/media/play_nav/regimen.mp4",
+      "poster": "/media/play_nav/regimen.webp",
+      "small": "/media/play_nav/regimen-sm.webp",
+      "w": 700,
+      "h": 382,
+      "duration": 11.1
+    },
+    {
+      "name": "petting",
+      "kind": "video",
+      "alt": "Petting a Pokémon in Pokémon-Amie",
+      "video": "/media/play_nav/petting.mp4",
+      "poster": "/media/play_nav/petting.webp",
+      "small": "/media/play_nav/petting-sm.webp",
+      "w": 228,
+      "h": 562,
+      "duration": 9
+    }
+  ],
+  "TERRARIUM": [
+    {
+      "name": "banner",
+      "kind": "video",
+      "alt": "Kanto as a 3D diorama under glass",
+      "video": "/media/TERRARIUM/banner.mp4",
+      "poster": "/media/TERRARIUM/banner.webp",
+      "small": "/media/TERRARIUM/banner-sm.webp",
+      "w": 960,
+      "h": 686,
+      "duration": 5.2
+    }
+  ],
+  "cleaner_mod_options": [
+    {
+      "name": "thumb",
+      "kind": "image",
+      "alt": "Cleaner Mod Options",
+      "src": "/media/cleaner_mod_options/thumb.webp",
+      "small": "/media/cleaner_mod_options/thumb-sm.webp",
+      "w": 512,
+      "h": 512
+    }
+  ]
+}

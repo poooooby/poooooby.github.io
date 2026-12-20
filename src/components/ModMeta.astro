@@ -1,0 +1,32 @@
+---
+import type { Mod } from "../data/mods";
+
+interface Props {
+  mod: Mod;
+  compact?: boolean;
+}
+const { mod, compact = false } = Astro.props;
+const date = mod.updated
+  ? new Date(mod.updated).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" })
+  : undefined;
+const downloads = mod.downloads.toLocaleString("en-US");
+---
+<div class:list={["meta", { compact }]} title={date ? `Updated ${date}` : undefined}>
+  <span class="meta-item"><b>v{mod.version}</b></span>
+  {date && !compact && <span class="meta-item">Updated {date}</span>}
+  {mod.downloads > 0 && <span class="meta-item">{downloads} downloads</span>}
+</div>
+<div class="actions">
+  {
+    mod.zip && (
+      <a class="btn btn-solid" href={mod.zip} style={`--accent:${mod.accent}`}>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m0 0 3.5-3.5M8 10 4.5 6.5M3 13h10" /></svg>
+        Download
+      </a>
+    )
+  }
+  <a class="btn btn-ghost" href={`https://github.com/${mod.repo.replace("https://github.com/", "")}`}>
+    Read more
+  </a>
+  {mod.links.map((l) => <a class="btn btn-ghost" href={l.href}>{l.label} ↗</a>)}
+</div>

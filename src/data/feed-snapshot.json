@@ -1,0 +1,664 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-20T12:41:01.770Z",
+  "count": 11,
+  "cart_count": 0,
+  "categories": [
+    "GAMEPLAY",
+    "CONTENT",
+    "BALANCE",
+    "ART",
+    "AUDIO",
+    "UI",
+    "QOL",
+    "TRANSLATION",
+    "TOTAL_CONVERSION",
+    "LIBRARY",
+    "TOOL",
+    "OTHER"
+  ],
+  "mods": [
+    {
+      "folder": "poooooby@cleaner_mod_options",
+      "id": "cleaner_mod_options",
+      "title": "Cleaner Mod Options",
+      "author": "Wooble",
+      "summary": "A tidier mod list. Hide disabled mods and mods for other games from the in-game mod menu.",
+      "categories": [
+        "UI",
+        "QOL"
+      ],
+      "tags": [
+        "mod menu",
+        "options",
+        "gen 1",
+        "gen 2",
+        "gen 3"
+      ],
+      "repo": "https://github.com/poooooby/cleaner-mod-options",
+      "github": "poooooby/cleaner-mod-options",
+      "license": "MIT",
+      "thumbnail": "thumbs/cleaner_mod_options.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/cleaner-mod-options/HEAD/README.md",
+      "update_check": "ok",
+      "games": [
+        "all"
+      ],
+      "api": 2,
+      "game_version": ">=0.3.0",
+      "profile": "content",
+      "permissions": [
+        "engine_internals"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "version": "1.0.1",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "v1.0.1",
+        "prerelease": false,
+        "published_at": "2026-10-17T16:50:28Z",
+        "zip": {
+          "name": "cleaner_mod_options-1.0.1.zip",
+          "url": "https://github.com/poooooby/cleaner-mod-options/releases/download/v1.0.1/cleaner_mod_options-1.0.1.zip",
+          "size": 8887
+        }
+      },
+      "last_release": "2026-10-17T16:50:28Z",
+      "first_release": "2026-10-15T23:09:12Z",
+      "downloads": {
+        "total": 127,
+        "as_of": "2026-12-20T12:41:01.765Z"
+      }
+    },
+    {
+      "folder": "poooooby@max_raids",
+      "id": "max_raids",
+      "title": "Galar Rising",
+      "author": "Wooble",
+      "summary": "Sword and Shield's Max Raid Battles in Ruby, Sapphire, Emerald, FireRed and LeafGreen.",
+      "categories": [
+        "GAMEPLAY",
+        "CONTENT"
+      ],
+      "tags": [
+        "dynamax",
+        "max raids",
+        "gigantamax",
+        "gen 3"
+      ],
+      "repo": "https://github.com/poooooby/max-raids",
+      "github": "poooooby/max-raids",
+      "thumbnail": "thumbs/max_raids.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/max-raids/HEAD/README.md",
+      "update_check": "ok",
+      "games": [
+        "gen3"
+      ],
+      "api": 2,
+      "profile": "content",
+      "permissions": [
+        "engine_internals"
+      ],
+      "dependencies": [
+        "national_dex_gen3@>=1.6.3",
+        "g9-battle-sprites-gen3@>=1.5.4"
+      ],
+      "conflicts": [],
+      "version": "1.2.5",
+      "latest": {
+        "version": "1.2.5",
+        "tag": "v1.2.5",
+        "name": "Galar Rising v1.2.5",
+        "prerelease": false,
+        "published_at": "2026-12-19T23:36:51Z",
+        "zip": {
+          "name": "max_raids-1.2.5.zip",
+          "url": "https://github.com/poooooby/max-raids/releases/download/v1.2.5/max_raids-1.2.5.zip",
+          "size": 23550568
+        }
+      },
+      "last_release": "2026-12-19T23:36:51Z",
+      "first_release": "2026-10-27T07:20:58Z",
+      "downloads": {
+        "total": 557,
+        "as_of": "2026-12-20T12:41:00.103Z"
+      }
+    },
+    {
+      "folder": "poooooby@play_nav",
+      "id": "play_nav",
+      "title": "NaviPlay",
+      "author": "Wooble",
+      "summary": "A second screen for your Pokémon. Pet them, feed them, play games with them and train them, on a DS-style touch screen.",
+      "categories": [
+        "GAMEPLAY",
+        "UI"
+      ],
+      "tags": [
+        "second screen",
+        "touch",
+        "pets",
+        "minigames",
+        "gen 1",
+        "gen 2",
+        "gen 3"
+      ],
+      "repo": "https://github.com/poooooby/PlayNav",
+      "github": "poooooby/PlayNav",
+      "license": "MIT",
+      "thumbnail": "thumbs/play_nav.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/PlayNav/HEAD/README.md",
+      "update_check": "ok",
+      "games": [
+        "gen1",
+        "gen2",
+        "gen3"
+      ],
+      "api": 2,
+      "game_version": ">=0.0.0-dev <2.0.0",
+      "profile": "content",
+      "affects_link": false,
+      "experimental": false,
+      "permissions": [
+        "engine_internals",
+        "background"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "version": "1.3.2",
+      "latest": {
+        "version": "1.3.2",
+        "tag": "v1.3.2",
+        "name": "NaviPlay v1.3.2",
+        "prerelease": false,
+        "published_at": "2026-11-24T04:26:59Z",
+        "zip": {
+          "name": "play_nav-1.3.2.zip",
+          "url": "https://github.com/poooooby/PlayNav/releases/download/v1.3.2/play_nav-1.3.2.zip",
+          "size": 4494788
+        }
+      },
+      "last_release": "2026-11-24T04:26:59Z",
+      "first_release": "2026-10-12T05:28:06Z",
+      "downloads": {
+        "total": 341,
+        "as_of": "2026-12-20T12:41:00.747Z"
+      }
+    },
+    {
+      "folder": "poooooby@TERRARIUM",
+      "id": "TERRARIUM",
+      "title": "Terrarium2",
+      "author": "Wooble",
+      "summary": "Kanto as a little world under glass: the Red, Blue and Yellow overworld as a living 3D diorama, with its own weather, its own hours and things living in it.",
+      "categories": [
+        "ART",
+        "GAMEPLAY"
+      ],
+      "tags": [
+        "3d",
+        "voxel",
+        "diorama",
+        "weather",
+        "gen 1"
+      ],
+      "repo": "https://github.com/poooooby/Terrarium",
+      "github": "poooooby/Terrarium",
+      "thumbnail": "thumbs/TERRARIUM.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/Terrarium/HEAD/README.md",
+      "update_check": "ok",
+      "games": [
+        "gen1"
+      ],
+      "api": 2,
+      "game_version": "0.0.0-dev || >=0.1.37 <2.0.0",
+      "profile": "content",
+      "affects_link": false,
+      "permissions": [
+        "engine_internals",
+        "filesystem"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "version": "1.61.0",
+      "latest": {
+        "version": "1.61.0",
+        "tag": "v1.61.0",
+        "name": "1.61.0",
+        "prerelease": false,
+        "published_at": "2026-11-13T16:48:25Z",
+        "zip": {
+          "name": "TERRARIUM-1.61.0.zip",
+          "url": "https://github.com/poooooby/Terrarium/releases/download/v1.61.0/TERRARIUM-1.61.0.zip",
+          "size": 26292948
+        }
+      },
+      "last_release": "2026-11-13T16:48:25Z",
+      "first_release": "2026-09-12T20:07:59Z",
+      "downloads": {
+        "total": 310,
+        "as_of": "2026-12-20T12:41:01.298Z"
+      }
+    },
+    {
+      "folder": "poooooby@wilds_of_hoenn",
+      "id": "wilds_of_hoenn",
+      "title": "Vivid Worlds",
+      "author": "Wooble",
+      "summary": "Wild Pokémon roam the overworld of Ruby, Sapphire, Emerald, FireRed and LeafGreen. Walk up to one to battle it, and bring a partner along. Formerly Wilds of Hoenn.",
+      "categories": [
+        "GAMEPLAY",
+        "ART"
+      ],
+      "tags": [
+        "overworld pokemon",
+        "followers",
+        "gen 3"
+      ],
+      "repo": "https://github.com/poooooby/wilds-of-hoenn",
+      "github": "poooooby/wilds-of-hoenn",
+      "license": "MIT",
+      "thumbnail": "thumbs/wilds_of_hoenn.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/wilds-of-hoenn/HEAD/README.md",
+      "update_check": "ok",
+      "games": [
+        "gen3"
+      ],
+      "api": 2,
+      "game_version": ">=0.0.0-0",
+      "profile": "content",
+      "affects_link": false,
+      "permissions": [
+        "engine_internals",
+        "background"
+      ],
+      "dependencies": [],
+      "conflicts": [
+        "wildfollowers",
+        "wilds_of_firered",
+        "untamed_advanced"
+      ],
+      "version": "2.4.0",
+      "latest": {
+        "version": "2.4.0",
+        "tag": "v2.4.0",
+        "name": "Vivid Worlds v2.4.0",
+        "prerelease": false,
+        "published_at": "2026-12-19T23:28:06Z",
+        "zip": {
+          "name": "vivid-worlds-v2.4.0.zip",
+          "url": "https://github.com/poooooby/wilds-of-hoenn/releases/download/v2.4.0/vivid-worlds-v2.4.0.zip",
+          "size": 28959028
+        }
+      },
+      "last_release": "2026-12-19T23:28:06Z",
+      "first_release": "2026-10-07T00:50:10Z",
+      "downloads": {
+        "total": 4512,
+        "as_of": "2026-12-20T12:40:58.249Z"
+      }
+    },
+    {
+      "folder": "poooooby@vivid_worlds_og",
+      "id": "vivid_worlds_og",
+      "title": "Vivid Worlds: OG",
+      "author": "Wooble",
+      "summary": "Wild Pokémon roam the overworld of Red, Blue, Yellow, Gold, Silver and Crystal, and a partner Pokémon walks with you, battles at your side and digs up treasure.",
+      "categories": [
+        "GAMEPLAY",
+        "ART"
+      ],
+      "tags": [
+        "overworld pokemon",
+        "followers",
+        "gen 1",
+        "gen 2"
+      ],
+      "repo": "https://github.com/poooooby/vivid-worlds-og",
+      "github": "poooooby/vivid-worlds-og",
+      "license": "MIT",
+      "thumbnail": "thumbs/vivid_worlds_og.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/vivid-worlds-og/HEAD/README.md",
+      "update_check": "ok",
+      "games": [
+        "gen1",
+        "gen2"
+      ],
+      "api": 2,
+      "game_version": ">=0.0.0-0",
+      "profile": "content",
+      "affects_link": false,
+      "permissions": [
+        "engine_internals"
+      ],
+      "dependencies": [],
+      "conflicts": [
+        "wilds_of_kanto_gen3",
+        "overworld_wild_spawns",
+        "overworldmons",
+        "SHINY_POKEMON",
+        "wildfollowers"
+      ],
+      "version": "1.3.3",
+      "latest": {
+        "version": "1.3.3",
+        "tag": "v1.3.3",
+        "name": "Vivid Worlds: OG 1.3.3",
+        "prerelease": false,
+        "published_at": "2026-12-16T23:53:56Z",
+        "zip": {
+          "name": "vivid-worlds-og-v1.3.3.zip",
+          "url": "https://github.com/poooooby/vivid-worlds-og/releases/download/v1.3.3/vivid-worlds-og-v1.3.3.zip",
+          "size": 3352949
+        }
+      },
+      "last_release": "2026-12-16T23:53:56Z",
+      "first_release": "2026-11-12T20:59:45Z",
+      "downloads": {
+        "total": 617,
+        "as_of": "2026-12-20T12:40:58.776Z"
+      }
+    },
+    {
+      "folder": "poooooby@national_dex_gen3",
+      "id": "national_dex_gen3",
+      "title": "WoobleDex",
+      "author": "Wooble",
+      "summary": "All 1025 Pokémon in every game, Red to Emerald, with today's moves, abilities, items and the Fairy type.",
+      "categories": [
+        "CONTENT",
+        "GAMEPLAY"
+      ],
+      "tags": [
+        "national dex",
+        "1025",
+        "fairy type",
+        "new moves",
+        "new abilities",
+        "gen 1",
+        "gen 2",
+        "gen 3"
+      ],
+      "repo": "https://github.com/poooooby/national_dex_gen3",
+      "github": "poooooby/national_dex_gen3",
+      "license": "MIT",
+      "thumbnail": "thumbs/national_dex_gen3.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/national_dex_gen3/HEAD/README.md",
+      "update_check": "ok",
+      "games": [
+        "gen1",
+        "gen2",
+        "gen3"
+      ],
+      "api": 2,
+      "game_version": ">=0.3.95",
+      "profile": "content",
+      "permissions": [
+        "engine_internals"
+      ],
+      "dependencies": [],
+      "conflicts": [
+        "1025dex",
+        "national_dex"
+      ],
+      "version": "1.26.1",
+      "latest": {
+        "version": "1.26.1",
+        "tag": "v1.26.1",
+        "name": "1.26.1",
+        "prerelease": false,
+        "published_at": "2026-12-19T23:27:46Z",
+        "zip": {
+          "name": "national_dex_gen3-1.26.1.zip",
+          "url": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.26.1/national_dex_gen3-1.26.1.zip",
+          "size": 22600496
+        }
+      },
+      "last_release": "2026-12-19T23:27:46Z",
+      "first_release": "2026-09-26T03:21:38Z",
+      "downloads": {
+        "total": 3082,
+        "as_of": "2026-12-20T12:40:55.674Z"
+      }
+    },
+    {
+      "folder": "poooooby@modern_spawns",
+      "id": "modern_spawns",
+      "title": "WoobleSpawns",
+      "author": "Wooble",
+      "summary": "Every route, cave and lake in Kanto, Johto and Hoenn gets fresh Pokémon from Generations 1 to 9, picked to fit the place.",
+      "categories": [
+        "GAMEPLAY",
+        "CONTENT"
+      ],
+      "tags": [
+        "wild pokemon",
+        "spawns",
+        "trainers",
+        "shiny",
+        "gen 1",
+        "gen 2",
+        "gen 3"
+      ],
+      "repo": "https://github.com/poooooby/g1r_modern_spawns",
+      "github": "poooooby/g1r_modern_spawns",
+      "thumbnail": "thumbs/modern_spawns.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/g1r_modern_spawns/HEAD/README.md",
+      "update_check": "ok",
+      "games": [
+        "gen1",
+        "gen2",
+        "gen3"
+      ],
+      "api": 2,
+      "game_version": ">=0.3.0",
+      "profile": "content",
+      "permissions": [
+        "engine_internals"
+      ],
+      "dependencies": [],
+      "conflicts": [
+        "1025Dex",
+        "wildfollowers"
+      ],
+      "version": "0.22.0",
+      "latest": {
+        "version": "0.22.0",
+        "tag": "v0.22.0",
+        "name": "0.22.0",
+        "prerelease": false,
+        "published_at": "2026-12-18T02:35:37Z",
+        "zip": {
+          "name": "modern_spawns-0.22.0.zip",
+          "url": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.22.0/modern_spawns-0.22.0.zip",
+          "size": 263875
+        }
+      },
+      "last_release": "2026-12-18T02:35:37Z",
+      "first_release": "2026-09-26T03:22:20Z",
+      "downloads": {
+        "total": 1304,
+        "as_of": "2026-12-20T12:40:56.934Z"
+      }
+    },
+    {
+      "folder": "poooooby@g9-battle-sprites-gen3",
+      "id": "g9-battle-sprites-gen3",
+      "title": "WoobleSpritePack",
+      "author": "Wooble",
+      "summary": "Animated, true-colour sprites for all 1025 Pokémon, from Red to Emerald.",
+      "categories": [
+        "ART"
+      ],
+      "tags": [
+        "sprites",
+        "animated",
+        "1025",
+        "gen 1",
+        "gen 2",
+        "gen 3"
+      ],
+      "repo": "https://github.com/poooooby/g9-battle-sprites-gen3",
+      "github": "poooooby/g9-battle-sprites-gen3",
+      "thumbnail": "thumbs/g9-battle-sprites-gen3.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/g9-battle-sprites-gen3/HEAD/README.md",
+      "update_check": "ok",
+      "games": [
+        "gen1",
+        "gen2",
+        "gen3"
+      ],
+      "api": 2,
+      "profile": "content",
+      "permissions": [
+        "engine_internals"
+      ],
+      "dependencies": [
+        {
+          "id": "national_dex_gen3",
+          "games": [
+            "gen3"
+          ]
+        }
+      ],
+      "conflicts": [
+        "1025Dex",
+        "g9-battle-sprites"
+      ],
+      "version": "1.12.1",
+      "latest": {
+        "version": "1.12.1",
+        "tag": "v1.12.1",
+        "name": "v1.12.1",
+        "prerelease": false,
+        "published_at": "2026-12-17T23:10:07Z",
+        "zip": {
+          "name": "g9-battle-sprites-gen3-1.12.1.zip",
+          "url": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.12.1/g9-battle-sprites-gen3-1.12.1.zip",
+          "size": 63553688
+        }
+      },
+      "last_release": "2026-12-17T23:10:07Z",
+      "first_release": "2026-10-07T04:53:35Z",
+      "downloads": {
+        "total": 2216,
+        "as_of": "2026-12-20T12:40:56.241Z"
+      }
+    },
+    {
+      "folder": "poooooby@gen3-hd-sprites",
+      "id": "gen3-hd-sprites",
+      "title": "WoobleView",
+      "author": "Wooble",
+      "summary": "Sharp Pokémon, battles that fit any screen, and battles set in a 3D world.",
+      "categories": [
+        "ART",
+        "UI"
+      ],
+      "tags": [
+        "hd",
+        "widescreen",
+        "3d battles",
+        "library",
+        "gen 3"
+      ],
+      "repo": "https://github.com/poooooby/gen3-hd-sprites",
+      "github": "poooooby/gen3-hd-sprites",
+      "thumbnail": "thumbs/gen3-hd-sprites.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/gen3-hd-sprites/HEAD/README.md",
+      "update_check": "ok",
+      "games": [
+        "gen1",
+        "gen2",
+        "gen3"
+      ],
+      "api": 2,
+      "profile": "content",
+      "permissions": [
+        "engine_internals"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "version": "0.19.1",
+      "latest": {
+        "version": "0.19.1",
+        "tag": "v0.19.1",
+        "name": "v0.19.1",
+        "prerelease": false,
+        "published_at": "2026-12-20T00:02:56Z",
+        "zip": {
+          "name": "gen3-hd-sprites-0.19.1.zip",
+          "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.19.1/gen3-hd-sprites-0.19.1.zip",
+          "size": 1268346
+        }
+      },
+      "last_release": "2026-12-20T00:02:56Z",
+      "first_release": "2026-10-10T07:52:23Z",
+      "downloads": {
+        "total": 1989,
+        "as_of": "2026-12-20T12:40:57.547Z"
+      }
+    },
+    {
+      "folder": "poooooby@woob_os",
+      "id": "woob_os",
+      "title": "WoobOS",
+      "author": "Wooble",
+      "summary": "The PC as a modern desktop. Boot it up, tap an app, and get on with your Pokémon.",
+      "categories": [
+        "UI",
+        "QOL"
+      ],
+      "tags": [
+        "pc",
+        "boxes",
+        "touch",
+        "gen 1",
+        "gen 2",
+        "gen 3"
+      ],
+      "repo": "https://github.com/poooooby/woob_os",
+      "github": "poooooby/woob_os",
+      "license": "MIT",
+      "thumbnail": "thumbs/woob_os.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/woob_os/HEAD/README.md",
+      "update_check": "ok",
+      "games": [
+        "gen1",
+        "gen2",
+        "gen3"
+      ],
+      "api": 2,
+      "game_version": ">=0.3.95",
+      "profile": "overhaul",
+      "experimental": false,
+      "permissions": [
+        "engine_internals"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "version": "1.1.1",
+      "latest": {
+        "version": "1.1.1",
+        "tag": "v1.1.1",
+        "name": "1.1.1",
+        "prerelease": false,
+        "published_at": "2026-12-20T00:57:12Z",
+        "zip": {
+          "name": "woob_os-1.1.1.zip",
+          "url": "https://github.com/poooooby/woob_os/releases/download/v1.1.1/woob_os-1.1.1.zip",
+          "size": 5455609
+        }
+      },
+      "last_release": "2026-12-20T00:57:12Z",
+      "first_release": "2026-11-02T01:02:14Z",
+      "downloads": {
+        "total": 1355,
+        "as_of": "2026-12-20T12:40:59.512Z"
+      }
+    }
+  ],
+  "carts": []
+}

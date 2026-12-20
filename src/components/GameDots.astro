@@ -1,0 +1,22 @@
+---
+import { GAMES, type Game } from "../data/mods";
+
+interface Props {
+  games: Game[];
+}
+const { games } = Astro.props;
+const on = new Set(games.map((g) => g.id));
+const label = games.length === GAMES.length ? "All 11 games" : games.map((g) => g.name).join(", ");
+---
+<div class="dots" role="img" aria-label={`Runs on ${label}`} title={label}>
+  {
+    [1, 2, 3].map((gen) => (
+      <span class="dots-gen">
+        {GAMES.filter((g) => g.gen === gen).map((g) => (
+          <i class:list={["dot", { off: !on.has(g.id) }]} style={`--c:${g.color}`} />
+        ))}
+      </span>
+    ))
+  }
+  <span class="dots-label">{games.length === GAMES.length ? "Red to Emerald" : label.length > 36 ? `${games[0].name} to ${games[games.length - 1].name}` : label}</span>
+</div>

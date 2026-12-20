@@ -1,0 +1,49 @@
+---
+import type { Media } from "../data/mods";
+
+// One picture or clip in a frame. A picture much squarer than its frame (a logo, a tall
+// phone clip) is shown whole over a blurred copy of itself instead of being cropped.
+interface Props {
+  media: Media;
+  size?: "full" | "small";
+  fit?: "cover" | "contain";
+  eager?: boolean;
+  hidden?: boolean;
+  index?: number;
+}
+const { media, size = "full", fit = "cover", eager = false, hidden = false, index } = Astro.props;
+const still = media.kind === "image" ? (size === "small" ? media.small : media.src) : size === "small" ? media.small : media.poster;
+const squarish = media.w / media.h < 1.3;
+const mode = squarish ? "contain backdrop" : fit;
+---
+<div class:list={["mf", mode]} data-index={index} hidden={hidden}>
+  {squarish && <img class="mf-bg" src={media.small} alt="" aria-hidden="true" loading="lazy" decoding="async" />}
+  {
+    media.kind === "video" ? (
+      <video
+        class="media"
+        data-autoplay
+        muted
+        loop
+        playsinline
+        preload="none"
+        poster={still}
+        width={media.w}
+        height={media.h}
+        aria-label={media.alt}
+      >
+        <source src={media.video} type="video/mp4" />
+      </video>
+    ) : (
+      <img
+        class="media"
+        src={still}
+        alt={media.alt}
+        width={media.w}
+        height={media.h}
+        loading={eager ? "eager" : "lazy"}
+        decoding="async"
+      />
+    )
+  }
+</div>
