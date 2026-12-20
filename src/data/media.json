@@ -1,6 +1,15 @@
 {
   "national_dex_gen3": [
     {
+      "name": "pokedex",
+      "kind": "image",
+      "alt": "The online WoobleDex Pokédex showing Shaymin's Sky Forme",
+      "src": "/media/national_dex_gen3/pokedex.webp",
+      "small": "/media/national_dex_gen3/pokedex-sm.webp",
+      "w": 1400,
+      "h": 928
+    },
+    {
       "name": "rotom-catalog",
       "kind": "image",
       "alt": "The Rotom Catalog, laid out as a store catalogue",
@@ -26,15 +35,6 @@
       "small": "/media/national_dex_gen3/machines-sm.webp",
       "w": 968,
       "h": 320
-    },
-    {
-      "name": "pokedex",
-      "kind": "image",
-      "alt": "The online WoobleDex Pokédex showing Shaymin's Sky Forme",
-      "src": "/media/national_dex_gen3/pokedex.webp",
-      "small": "/media/national_dex_gen3/pokedex-sm.webp",
-      "w": 1400,
-      "h": 928
     }
   ],
   "g9-battle-sprites-gen3": [

@@ -4,10 +4,10 @@
     "national_dex_gen3": {
       "repo": "poooooby/national_dex_gen3",
       "items": [
+        { "name": "pokedex", "src": "docs/images/pokedex.png", "alt": "The online WoobleDex Pokédex showing Shaymin's Sky Forme" },
         { "name": "rotom-catalog", "src": "docs/images/forms/rotom-catalog.png", "alt": "The Rotom Catalog, laid out as a store catalogue" },
         { "name": "lafurfrou", "src": "docs/images/forms/lafurfrou.png", "alt": "The LaFurfrou magazine of Furfrou trims" },
-        { "name": "machines", "src": "docs/images/vending/machines.png", "alt": "WoobleDex's vending machines in a department store" },
-        { "name": "pokedex", "src": "docs/images/pokedex.png", "alt": "The online WoobleDex Pokédex showing Shaymin's Sky Forme" }
+        { "name": "machines", "src": "docs/images/vending/machines.png", "alt": "WoobleDex's vending machines in a department store" }
       ]
     },
     "g9-battle-sprites-gen3": {
