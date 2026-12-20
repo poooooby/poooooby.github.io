@@ -90,15 +90,15 @@
   ],
   "wilds_of_hoenn": [
     {
-      "name": "life",
+      "name": "intro",
       "kind": "video",
-      "alt": "Wild Pokémon roaming the overworld",
-      "video": "/media/wilds_of_hoenn/life.mp4",
-      "poster": "/media/wilds_of_hoenn/life.webp",
-      "small": "/media/wilds_of_hoenn/life-sm.webp",
+      "alt": "Vivid Worlds: wild Pokémon roaming the overworld",
+      "video": "/media/wilds_of_hoenn/intro.mp4",
+      "poster": "/media/wilds_of_hoenn/intro.webp",
+      "small": "/media/wilds_of_hoenn/intro-sm.webp",
       "w": 600,
       "h": 320,
-      "duration": 31.5
+      "duration": 27.4
     },
     {
       "name": "battle",

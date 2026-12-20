@@ -2,3 +2,5 @@ node_modules/
 dist/
 .astro/
 .media-cache/
+# Source videos are large; only their web versions in public/media are kept.
+scripts/shots/*.mp4

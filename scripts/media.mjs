@@ -115,8 +115,9 @@ for (const [id, mod] of Object.entries(list.mods)) {
       console.log(`${id}/${it.name}: unchanged`);
       continue;
     }
-    const meta = await sharp(cached).metadata();
-    const animated = (meta.pages || 1) > 1;
+    const isVideo = /\.(mp4|webm|mov)$/i.test(cached);
+    const meta = isVideo ? { format: "video" } : await sharp(cached).metadata();
+    const animated = isVideo || (meta.pages || 1) > 1;
     if (animated) {
       const info = await clip(cached, dir, it.name, meta);
       manifest[id].push({ name: it.name, kind: "video", alt: it.alt, video: base + ".mp4", poster: base + ".webp", small: base + "-sm.webp", ...info });

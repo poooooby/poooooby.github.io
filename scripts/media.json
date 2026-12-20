@@ -33,7 +33,7 @@
     "wilds_of_hoenn": {
       "repo": "poooooby/wilds-of-hoenn",
       "items": [
-        { "name": "life", "src": "imgs/wohlife.gif", "alt": "Wild Pokémon roaming the overworld" },
+        { "name": "intro", "src": "shots/vividworlds-intro.mp4", "alt": "Vivid Worlds: wild Pokémon roaming the overworld" },
         { "name": "battle", "src": "imgs/wohbattle.gif", "alt": "A partner Pokémon battling a wild Pokémon in the overworld" },
         { "name": "forage", "src": "imgs/wohforage.gif", "alt": "A partner Pokémon digging up an item" },
         { "name": "play", "src": "imgs/wohplay.gif", "alt": "Playing with the partner Pokémon" }
