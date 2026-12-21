@@ -60,9 +60,11 @@
       "repo": "poooooby/woob_os",
       "items": [
         { "name": "boxes", "src": "docs/screenshots/boxes.png", "alt": "WoobOS Boxes app" },
-        { "name": "gps-map", "src": "docs/screenshots/gps-map.png", "alt": "A route traced on WoobOS's 3D map" },
+        { "name": "mart", "src": "docs/screenshots/mart.png", "alt": "WoobOS's Mart: Poké Balls on the shelf and the clerk at the till" },
         { "name": "pokecenter", "src": "docs/screenshots/pokecenter.png", "alt": "The nurse at her counter in the Pokémon Center" },
-        { "name": "pokedex", "src": "docs/screenshots/pokedex.png", "alt": "WoobOS's rebuilt Pokédex" }
+        { "name": "casino", "src": "docs/screenshots/casino.png", "alt": "The Rocket Casino's home page: Volt Switch Slots, the account feed and the prize drop" },
+        { "name": "pokedex", "src": "docs/screenshots/pokedex.png", "alt": "WoobOS's rebuilt Pokédex" },
+        { "name": "gps-map", "src": "docs/screenshots/gps-map.png", "alt": "A route traced on WoobOS's 3D map" }
       ]
     },
     "play_nav": {

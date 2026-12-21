@@ -32,6 +32,8 @@ const BENTO: Record<string, string> = {
   woob_os: "b-wide",
   vivid_worlds_og: "b-wide",
 };
+// Cards that show every picture with thumbnails to switch them; the rest show their cover.
+const GALLERY = new Set(["woob_os"]);
 const INDEX = "poooooby/wooble-mod-index";
 
 // The carts sit on two shelves: Game Boy labels, then Game Boy Advance ones.
@@ -195,10 +197,33 @@ const shelves: { kind: string; label: string; carts: Cart[] }[] = [
           {
             more.map((m, i) => (
               <article class:list={["card", BENTO[m.id] ?? "b-small"]} style={`--accent:${m.accent}; --d:${(i % 3) * 70}ms`} data-reveal data-glow>
-                {m.cover && (
-                  <div class="card-media">
-                    <MediaFrame media={m.cover} size={BENTO[m.id] ? "full" : "small"} />
+                {GALLERY.has(m.id) && m.media.length > 1 ? (
+                  <div class="card-gallery" data-gallery>
+                    <div class="card-media">
+                      {m.media.map((x, k) => (
+                        <MediaFrame media={x} fit="contain" hidden={k > 0} index={k} />
+                      ))}
+                    </div>
+                    <div class="thumbs card-thumbs" role="tablist" aria-label={`${m.title} pictures`}>
+                      {m.media.map((x, k) => (
+                        <button
+                          type="button"
+                          role="tab"
+                          aria-selected={k === 0 ? "true" : "false"}
+                          aria-label={x.alt}
+                          data-show={k}
+                        >
+                          <img src={x.small} alt="" loading="lazy" width={x.w} height={x.h} />
+                        </button>
+                      ))}
+                    </div>
                   </div>
+                ) : (
+                  m.cover && (
+                    <div class="card-media">
+                      <MediaFrame media={m.cover} size={BENTO[m.id] ? "full" : "small"} />
+                    </div>
+                  )
                 )}
                 <div class="card-body">
                   <h3>{m.title}</h3>
@@ -422,7 +447,7 @@ const shelves: { kind: string; label: string; carts: Cart[] }[] = [
 
     // A feature's thumbnails switch its big picture.
     document.querySelectorAll<HTMLElement>("[data-gallery]").forEach((g) => {
-      const items = [...g.querySelectorAll<HTMLElement>(".frame .mf")];
+      const items = [...g.querySelectorAll<HTMLElement>(".frame .mf, .card-media .mf")];
       const tabs = [...g.querySelectorAll<HTMLButtonElement>("[data-show]")];
       tabs.forEach((tab) =>
         tab.addEventListener("click", () => {

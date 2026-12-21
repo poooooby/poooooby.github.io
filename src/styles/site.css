@@ -772,6 +772,19 @@ h3 {
 .card:hover .card-media .media {
   transform: scale(1.04);
 }
+.card-gallery .card-media .mf {
+  animation: fade 0.35s ease;
+}
+.card-thumbs {
+  margin: 0;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg2);
+}
+.card-thumbs button {
+  width: 64px;
+  aspect-ratio: 4 / 3;
+}
 .card-body {
   display: flex;
   flex-direction: column;

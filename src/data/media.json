@@ -222,11 +222,11 @@
       "h": 768
     },
     {
-      "name": "gps-map",
+      "name": "mart",
       "kind": "image",
-      "alt": "A route traced on WoobOS's 3D map",
-      "src": "/media/woob_os/gps-map.webp",
-      "small": "/media/woob_os/gps-map-sm.webp",
+      "alt": "WoobOS's Mart: Poké Balls on the shelf and the clerk at the till",
+      "src": "/media/woob_os/mart.webp",
+      "small": "/media/woob_os/mart-sm.webp",
       "w": 1024,
       "h": 768
     },
@@ -240,11 +240,29 @@
       "h": 768
     },
     {
+      "name": "casino",
+      "kind": "image",
+      "alt": "The Rocket Casino's home page: Volt Switch Slots, the account feed and the prize drop",
+      "src": "/media/woob_os/casino.webp",
+      "small": "/media/woob_os/casino-sm.webp",
+      "w": 1024,
+      "h": 768
+    },
+    {
       "name": "pokedex",
       "kind": "image",
       "alt": "WoobOS's rebuilt Pokédex",
       "src": "/media/woob_os/pokedex.webp",
       "small": "/media/woob_os/pokedex-sm.webp",
+      "w": 1024,
+      "h": 768
+    },
+    {
+      "name": "gps-map",
+      "kind": "image",
+      "alt": "A route traced on WoobOS's 3D map",
+      "src": "/media/woob_os/gps-map.webp",
+      "small": "/media/woob_os/gps-map-sm.webp",
       "w": 1024,
       "h": 768
     }
