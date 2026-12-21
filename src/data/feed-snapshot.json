@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T12:41:01.770Z",
+  "generated_at": "2026-12-21T15:51:23.396Z",
   "count": 11,
-  "cart_count": 0,
+  "cart_count": 22,
   "categories": [
     "GAMEPLAY",
     "CONTENT",
@@ -68,8 +68,8 @@
       "last_release": "2026-10-17T16:50:28Z",
       "first_release": "2026-10-15T23:09:12Z",
       "downloads": {
-        "total": 127,
-        "as_of": "2026-12-20T12:41:01.765Z"
+        "total": 129,
+        "as_of": "2026-12-21T15:51:22.894Z"
       }
     },
     {
@@ -102,7 +102,7 @@
         "engine_internals"
       ],
       "dependencies": [
-        "national_dex_gen3@>=1.6.3",
+        "national_dex_gen3@>=1.19.5",
         "g9-battle-sprites-gen3@>=1.5.4"
       ],
       "conflicts": [],
@@ -122,8 +122,8 @@
       "last_release": "2026-12-19T23:36:51Z",
       "first_release": "2026-10-27T07:20:58Z",
       "downloads": {
-        "total": 557,
-        "as_of": "2026-12-20T12:41:00.103Z"
+        "total": 568,
+        "as_of": "2026-12-21T15:51:21.432Z"
       }
     },
     {
@@ -183,8 +183,8 @@
       "last_release": "2026-11-24T04:26:59Z",
       "first_release": "2026-10-12T05:28:06Z",
       "downloads": {
-        "total": 341,
-        "as_of": "2026-12-20T12:41:00.747Z"
+        "total": 344,
+        "as_of": "2026-12-21T15:51:21.960Z"
       }
     },
     {
@@ -238,8 +238,8 @@
       "last_release": "2026-11-13T16:48:25Z",
       "first_release": "2026-09-12T20:07:59Z",
       "downloads": {
-        "total": 310,
-        "as_of": "2026-12-20T12:41:01.298Z"
+        "total": 311,
+        "as_of": "2026-12-21T15:51:22.452Z"
       }
     },
     {
@@ -296,8 +296,8 @@
       "last_release": "2026-12-19T23:28:06Z",
       "first_release": "2026-10-07T00:50:10Z",
       "downloads": {
-        "total": 4512,
-        "as_of": "2026-12-20T12:40:58.249Z"
+        "total": 4595,
+        "as_of": "2026-12-21T15:51:19.766Z"
       }
     },
     {
@@ -357,8 +357,8 @@
       "last_release": "2026-12-16T23:53:56Z",
       "first_release": "2026-11-12T20:59:45Z",
       "downloads": {
-        "total": 617,
-        "as_of": "2026-12-20T12:40:58.776Z"
+        "total": 627,
+        "as_of": "2026-12-21T15:51:20.238Z"
       }
     },
     {
@@ -419,8 +419,8 @@
       "last_release": "2026-12-19T23:27:46Z",
       "first_release": "2026-09-26T03:21:38Z",
       "downloads": {
-        "total": 3082,
-        "as_of": "2026-12-20T12:40:55.674Z"
+        "total": 3143,
+        "as_of": "2026-12-21T15:51:17.470Z"
       }
     },
     {
@@ -463,24 +463,24 @@
         "1025Dex",
         "wildfollowers"
       ],
-      "version": "0.22.0",
+      "version": "0.23.0",
       "latest": {
-        "version": "0.22.0",
-        "tag": "v0.22.0",
-        "name": "0.22.0",
+        "version": "0.23.0",
+        "tag": "v0.23.0",
+        "name": "0.23.0",
         "prerelease": false,
-        "published_at": "2026-12-18T02:35:37Z",
+        "published_at": "2026-12-21T01:13:55Z",
         "zip": {
-          "name": "modern_spawns-0.22.0.zip",
-          "url": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.22.0/modern_spawns-0.22.0.zip",
-          "size": 263875
+          "name": "modern_spawns-0.23.0.zip",
+          "url": "https://github.com/poooooby/g1r_modern_spawns/releases/download/v0.23.0/modern_spawns-0.23.0.zip",
+          "size": 264551
         }
       },
-      "last_release": "2026-12-18T02:35:37Z",
+      "last_release": "2026-12-21T01:13:55Z",
       "first_release": "2026-09-26T03:22:20Z",
       "downloads": {
-        "total": 1304,
-        "as_of": "2026-12-20T12:40:56.934Z"
+        "total": 1340,
+        "as_of": "2026-12-21T15:51:18.574Z"
       }
     },
     {
@@ -527,24 +527,24 @@
         "1025Dex",
         "g9-battle-sprites"
       ],
-      "version": "1.12.1",
+      "version": "1.13.0",
       "latest": {
-        "version": "1.12.1",
-        "tag": "v1.12.1",
-        "name": "v1.12.1",
+        "version": "1.13.0",
+        "tag": "v1.13.0",
+        "name": "v1.13.0",
         "prerelease": false,
-        "published_at": "2026-12-17T23:10:07Z",
+        "published_at": "2026-12-21T06:50:40Z",
         "zip": {
-          "name": "g9-battle-sprites-gen3-1.12.1.zip",
-          "url": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.12.1/g9-battle-sprites-gen3-1.12.1.zip",
-          "size": 63553688
+          "name": "g9-battle-sprites-gen3-1.13.0.zip",
+          "url": "https://github.com/poooooby/g9-battle-sprites-gen3/releases/download/v1.13.0/g9-battle-sprites-gen3-1.13.0.zip",
+          "size": 65746562
         }
       },
-      "last_release": "2026-12-17T23:10:07Z",
+      "last_release": "2026-12-21T06:50:40Z",
       "first_release": "2026-10-07T04:53:35Z",
       "downloads": {
-        "total": 2216,
-        "as_of": "2026-12-20T12:40:56.241Z"
+        "total": 2283,
+        "as_of": "2026-12-21T15:51:18.033Z"
       }
     },
     {
@@ -581,24 +581,24 @@
       ],
       "dependencies": [],
       "conflicts": [],
-      "version": "0.19.1",
+      "version": "0.19.2",
       "latest": {
-        "version": "0.19.1",
-        "tag": "v0.19.1",
-        "name": "v0.19.1",
+        "version": "0.19.2",
+        "tag": "v0.19.2",
+        "name": "v0.19.2",
         "prerelease": false,
-        "published_at": "2026-12-20T00:02:56Z",
+        "published_at": "2026-12-20T17:03:48Z",
         "zip": {
-          "name": "gen3-hd-sprites-0.19.1.zip",
-          "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.19.1/gen3-hd-sprites-0.19.1.zip",
-          "size": 1268346
+          "name": "gen3-hd-sprites-0.19.2.zip",
+          "url": "https://github.com/poooooby/gen3-hd-sprites/releases/download/v0.19.2/gen3-hd-sprites-0.19.2.zip",
+          "size": 1272488
         }
       },
-      "last_release": "2026-12-20T00:02:56Z",
+      "last_release": "2026-12-20T17:03:48Z",
       "first_release": "2026-10-10T07:52:23Z",
       "downloads": {
-        "total": 1989,
-        "as_of": "2026-12-20T12:40:57.547Z"
+        "total": 2050,
+        "as_of": "2026-12-21T15:51:19.177Z"
       }
     },
     {
@@ -639,26 +639,2593 @@
       ],
       "dependencies": [],
       "conflicts": [],
-      "version": "1.1.1",
+      "version": "1.1.2",
       "latest": {
-        "version": "1.1.1",
-        "tag": "v1.1.1",
-        "name": "1.1.1",
+        "version": "1.1.2",
+        "tag": "v1.1.2",
+        "name": "1.1.2",
         "prerelease": false,
-        "published_at": "2026-12-20T00:57:12Z",
+        "published_at": "2026-12-20T17:03:23Z",
         "zip": {
-          "name": "woob_os-1.1.1.zip",
-          "url": "https://github.com/poooooby/woob_os/releases/download/v1.1.1/woob_os-1.1.1.zip",
-          "size": 5455609
+          "name": "woob_os-1.1.2.zip",
+          "url": "https://github.com/poooooby/woob_os/releases/download/v1.1.2/woob_os-1.1.2.zip",
+          "size": 5455933
         }
       },
-      "last_release": "2026-12-20T00:57:12Z",
+      "last_release": "2026-12-20T17:03:23Z",
       "first_release": "2026-11-02T01:02:14Z",
       "downloads": {
-        "total": 1355,
-        "as_of": "2026-12-20T12:40:59.512Z"
+        "total": 1397,
+        "as_of": "2026-12-21T15:51:20.945Z"
       }
     }
   ],
-  "carts": []
+  "carts": [
+    {
+      "folder": "poooooby@wooble_blue",
+      "id": "wooble_blue",
+      "title": "Wooble's Blue",
+      "author": "Wooble",
+      "summary": "Blue: all 1025 Pokémon, living worlds, WoobOS and more. Add your own mods too.",
+      "version": "1.0.1",
+      "base": "blue",
+      "seal": "open",
+      "shell": "#2f5fc8",
+      "tags": [
+        "wooble",
+        "blue",
+        "gen 1",
+        "1025"
+      ],
+      "repo": "https://github.com/poooooby/wooble-carts",
+      "github": "poooooby/wooble-carts",
+      "automatic_version_check": true,
+      "mods": [
+        {
+          "id": "vivid_worlds_og",
+          "source": "github",
+          "repo": "poooooby/vivid-worlds-og",
+          "version": "1.3.3",
+          "sha256": "b2f50f0369dca3ae9a66c7edf5c96c102ae15d6f8bd3d07407f052a116123994"
+        },
+        {
+          "id": "national_dex_gen3",
+          "source": "github",
+          "repo": "poooooby/national_dex_gen3",
+          "version": "1.26.1",
+          "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343"
+        },
+        {
+          "id": "modern_spawns",
+          "source": "github",
+          "repo": "poooooby/g1r_modern_spawns",
+          "version": "0.23.0",
+          "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9"
+        },
+        {
+          "id": "woob_os",
+          "source": "github",
+          "repo": "poooooby/woob_os",
+          "version": "1.1.2",
+          "sha256": "13371c904fe1741682e75bc1a307458b081ec4e9236369c429ce97363943e807"
+        },
+        {
+          "id": "gen3-hd-sprites",
+          "source": "github",
+          "repo": "poooooby/gen3-hd-sprites",
+          "version": "0.19.2",
+          "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f"
+        },
+        {
+          "id": "g9-battle-sprites-gen3",
+          "source": "github",
+          "repo": "poooooby/g9-battle-sprites-gen3",
+          "version": "1.13.0",
+          "sha256": "787f5531eb593c0a5fb47c49ddf709332030267a140edcc04deceb54e8a93d60"
+        },
+        {
+          "id": "cleaner_mod_options",
+          "source": "github",
+          "repo": "poooooby/cleaner-mod-options",
+          "version": "1.0.1",
+          "sha256": "6f7621fb721b9080ff84ebe1d1c54e3769909f5a31e6a7d5ebad2a28f103bd3f"
+        }
+      ],
+      "load_order": [
+        "vivid_worlds_og",
+        "national_dex_gen3",
+        "modern_spawns",
+        "woob_os",
+        "gen3-hd-sprites",
+        "g9-battle-sprites-gen3",
+        "cleaner_mod_options"
+      ],
+      "game_version": ">=0.4.18 <1.0.0",
+      "license": "MIT",
+      "thumbnail": "https://raw.githubusercontent.com/poooooby/wooble-carts/v1.0.1/carts/wooble_blue/label.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/wooble-carts/HEAD/README.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "Wooble's carts 1.0.1",
+        "prerelease": false,
+        "published_at": "2026-12-21T13:19:20Z",
+        "zip": {
+          "name": "wooble_blue-1.0.1.g1rcart",
+          "url": "https://github.com/poooooby/wooble-carts/releases/download/v1.0.1/wooble_blue-1.0.1.g1rcart",
+          "size": 306603
+        }
+      },
+      "update_check": "ok",
+      "first_release": "2026-12-21T01:12:29Z",
+      "last_release": "2026-12-21T13:19:20Z",
+      "downloads": {
+        "total": 2,
+        "as_of": "2026-12-21T15:51:23.396Z"
+      }
+    },
+    {
+      "folder": "poooooby@wooble_blue_ds",
+      "id": "wooble_blue_ds",
+      "title": "Wooble's Blue (DS)",
+      "author": "Wooble",
+      "summary": "Blue: all 1025 Pokémon, living worlds, WoobOS, plus Kanto Gear's second screen and NaviPlay. Add your own mods too.",
+      "version": "1.0.1",
+      "base": "blue",
+      "seal": "open",
+      "shell": "#2f5fc8",
+      "finish": "holo",
+      "tags": [
+        "wooble",
+        "blue",
+        "gen 1",
+        "1025",
+        "dual screen",
+        "kanto gear",
+        "naviplay"
+      ],
+      "repo": "https://github.com/poooooby/wooble-carts",
+      "github": "poooooby/wooble-carts",
+      "automatic_version_check": true,
+      "mods": [
+        {
+          "id": "vivid_worlds_og",
+          "source": "github",
+          "repo": "poooooby/vivid-worlds-og",
+          "version": "1.3.3",
+          "sha256": "b2f50f0369dca3ae9a66c7edf5c96c102ae15d6f8bd3d07407f052a116123994"
+        },
+        {
+          "id": "national_dex_gen3",
+          "source": "github",
+          "repo": "poooooby/national_dex_gen3",
+          "version": "1.26.1",
+          "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343"
+        },
+        {
+          "id": "modern_spawns",
+          "source": "github",
+          "repo": "poooooby/g1r_modern_spawns",
+          "version": "0.23.0",
+          "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9"
+        },
+        {
+          "id": "woob_os",
+          "source": "github",
+          "repo": "poooooby/woob_os",
+          "version": "1.1.2",
+          "sha256": "13371c904fe1741682e75bc1a307458b081ec4e9236369c429ce97363943e807"
+        },
+        {
+          "id": "kanto_gear",
+          "source": "github",
+          "repo": "AverageConsumer/kanto-gear",
+          "version": "4.6.5",
+          "sha256": "5fe8e3b4ba0ba9dd4738baa3cb49d952074733576e6f5809957213bad0cd83fc"
+        },
+        {
+          "id": "play_nav",
+          "source": "github",
+          "repo": "poooooby/PlayNav",
+          "version": "1.3.2",
+          "sha256": "5e408fbcaa3cb21f5f90a18a47ea185b4589a19384905773a0275c259f0e9dc8"
+        },
+        {
+          "id": "gen3-hd-sprites",
+          "source": "github",
+          "repo": "poooooby/gen3-hd-sprites",
+          "version": "0.19.2",
+          "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f"
+        },
+        {
+          "id": "g9-battle-sprites-gen3",
+          "source": "github",
+          "repo": "poooooby/g9-battle-sprites-gen3",
+          "version": "1.13.0",
+          "sha256": "787f5531eb593c0a5fb47c49ddf709332030267a140edcc04deceb54e8a93d60"
+        },
+        {
+          "id": "cleaner_mod_options",
+          "source": "github",
+          "repo": "poooooby/cleaner-mod-options",
+          "version": "1.0.1",
+          "sha256": "6f7621fb721b9080ff84ebe1d1c54e3769909f5a31e6a7d5ebad2a28f103bd3f"
+        }
+      ],
+      "load_order": [
+        "vivid_worlds_og",
+        "national_dex_gen3",
+        "modern_spawns",
+        "woob_os",
+        "kanto_gear",
+        "play_nav",
+        "gen3-hd-sprites",
+        "g9-battle-sprites-gen3",
+        "cleaner_mod_options"
+      ],
+      "game_version": ">=0.4.18 <1.0.0",
+      "license": "MIT",
+      "thumbnail": "https://raw.githubusercontent.com/poooooby/wooble-carts/v1.0.1/carts/wooble_blue_ds/label.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/wooble-carts/HEAD/README.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "Wooble's carts 1.0.1",
+        "prerelease": false,
+        "published_at": "2026-12-21T13:19:20Z",
+        "zip": {
+          "name": "wooble_blue_ds-1.0.1.g1rcart",
+          "url": "https://github.com/poooooby/wooble-carts/releases/download/v1.0.1/wooble_blue_ds-1.0.1.g1rcart",
+          "size": 281171
+        }
+      },
+      "update_check": "ok",
+      "first_release": "2026-12-21T01:12:29Z",
+      "last_release": "2026-12-21T13:19:20Z",
+      "downloads": {
+        "total": 2,
+        "as_of": "2026-12-21T15:51:23.396Z"
+      }
+    },
+    {
+      "folder": "poooooby@wooble_crystal",
+      "id": "wooble_crystal",
+      "title": "Wooble's Crystal",
+      "author": "Wooble",
+      "summary": "Crystal: all 1025 Pokémon, living worlds, WoobOS and more. Add your own mods too.",
+      "version": "1.0.1",
+      "base": "crystal",
+      "seal": "open",
+      "shell": "#7fd0e8",
+      "tags": [
+        "wooble",
+        "crystal",
+        "gen 2",
+        "1025"
+      ],
+      "repo": "https://github.com/poooooby/wooble-carts",
+      "github": "poooooby/wooble-carts",
+      "automatic_version_check": true,
+      "mods": [
+        {
+          "id": "vivid_worlds_og",
+          "source": "github",
+          "repo": "poooooby/vivid-worlds-og",
+          "version": "1.3.3",
+          "sha256": "b2f50f0369dca3ae9a66c7edf5c96c102ae15d6f8bd3d07407f052a116123994"
+        },
+        {
+          "id": "national_dex_gen3",
+          "source": "github",
+          "repo": "poooooby/national_dex_gen3",
+          "version": "1.26.1",
+          "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343"
+        },
+        {
+          "id": "modern_spawns",
+          "source": "github",
+          "repo": "poooooby/g1r_modern_spawns",
+          "version": "0.23.0",
+          "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9"
+        },
+        {
+          "id": "woob_os",
+          "source": "github",
+          "repo": "poooooby/woob_os",
+          "version": "1.1.2",
+          "sha256": "13371c904fe1741682e75bc1a307458b081ec4e9236369c429ce97363943e807"
+        },
+        {
+          "id": "gen3-hd-sprites",
+          "source": "github",
+          "repo": "poooooby/gen3-hd-sprites",
+          "version": "0.19.2",
+          "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f"
+        },
+        {
+          "id": "g9-battle-sprites-gen3",
+          "source": "github",
+          "repo": "poooooby/g9-battle-sprites-gen3",
+          "version": "1.13.0",
+          "sha256": "787f5531eb593c0a5fb47c49ddf709332030267a140edcc04deceb54e8a93d60"
+        },
+        {
+          "id": "cleaner_mod_options",
+          "source": "github",
+          "repo": "poooooby/cleaner-mod-options",
+          "version": "1.0.1",
+          "sha256": "6f7621fb721b9080ff84ebe1d1c54e3769909f5a31e6a7d5ebad2a28f103bd3f"
+        }
+      ],
+      "load_order": [
+        "vivid_worlds_og",
+        "national_dex_gen3",
+        "modern_spawns",
+        "woob_os",
+        "gen3-hd-sprites",
+        "g9-battle-sprites-gen3",
+        "cleaner_mod_options"
+      ],
+      "game_version": ">=0.4.18 <1.0.0",
+      "license": "MIT",
+      "thumbnail": "https://raw.githubusercontent.com/poooooby/wooble-carts/v1.0.1/carts/wooble_crystal/label.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/wooble-carts/HEAD/README.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "Wooble's carts 1.0.1",
+        "prerelease": false,
+        "published_at": "2026-12-21T13:19:20Z",
+        "zip": {
+          "name": "wooble_crystal-1.0.1.g1rcart",
+          "url": "https://github.com/poooooby/wooble-carts/releases/download/v1.0.1/wooble_crystal-1.0.1.g1rcart",
+          "size": 338895
+        }
+      },
+      "update_check": "ok",
+      "first_release": "2026-12-21T01:12:29Z",
+      "last_release": "2026-12-21T13:19:20Z",
+      "downloads": {
+        "total": 2,
+        "as_of": "2026-12-21T15:51:23.396Z"
+      }
+    },
+    {
+      "folder": "poooooby@wooble_crystal_ds",
+      "id": "wooble_crystal_ds",
+      "title": "Wooble's Crystal (DS)",
+      "author": "Wooble",
+      "summary": "Crystal: all 1025 Pokémon, living worlds, WoobOS, plus Kanto Gear's second screen and NaviPlay. Add your own mods too.",
+      "version": "1.0.1",
+      "base": "crystal",
+      "seal": "open",
+      "shell": "#7fd0e8",
+      "finish": "holo",
+      "tags": [
+        "wooble",
+        "crystal",
+        "gen 2",
+        "1025",
+        "dual screen",
+        "kanto gear",
+        "naviplay"
+      ],
+      "repo": "https://github.com/poooooby/wooble-carts",
+      "github": "poooooby/wooble-carts",
+      "automatic_version_check": true,
+      "mods": [
+        {
+          "id": "vivid_worlds_og",
+          "source": "github",
+          "repo": "poooooby/vivid-worlds-og",
+          "version": "1.3.3",
+          "sha256": "b2f50f0369dca3ae9a66c7edf5c96c102ae15d6f8bd3d07407f052a116123994"
+        },
+        {
+          "id": "national_dex_gen3",
+          "source": "github",
+          "repo": "poooooby/national_dex_gen3",
+          "version": "1.26.1",
+          "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343"
+        },
+        {
+          "id": "modern_spawns",
+          "source": "github",
+          "repo": "poooooby/g1r_modern_spawns",
+          "version": "0.23.0",
+          "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9"
+        },
+        {
+          "id": "woob_os",
+          "source": "github",
+          "repo": "poooooby/woob_os",
+          "version": "1.1.2",
+          "sha256": "13371c904fe1741682e75bc1a307458b081ec4e9236369c429ce97363943e807"
+        },
+        {
+          "id": "kanto_gear",
+          "source": "github",
+          "repo": "AverageConsumer/kanto-gear",
+          "version": "4.6.5",
+          "sha256": "5fe8e3b4ba0ba9dd4738baa3cb49d952074733576e6f5809957213bad0cd83fc"
+        },
+        {
+          "id": "play_nav",
+          "source": "github",
+          "repo": "poooooby/PlayNav",
+          "version": "1.3.2",
+          "sha256": "5e408fbcaa3cb21f5f90a18a47ea185b4589a19384905773a0275c259f0e9dc8"
+        },
+        {
+          "id": "gen3-hd-sprites",
+          "source": "github",
+          "repo": "poooooby/gen3-hd-sprites",
+          "version": "0.19.2",
+          "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f"
+        },
+        {
+          "id": "g9-battle-sprites-gen3",
+          "source": "github",
+          "repo": "poooooby/g9-battle-sprites-gen3",
+          "version": "1.13.0",
+          "sha256": "787f5531eb593c0a5fb47c49ddf709332030267a140edcc04deceb54e8a93d60"
+        },
+        {
+          "id": "cleaner_mod_options",
+          "source": "github",
+          "repo": "poooooby/cleaner-mod-options",
+          "version": "1.0.1",
+          "sha256": "6f7621fb721b9080ff84ebe1d1c54e3769909f5a31e6a7d5ebad2a28f103bd3f"
+        }
+      ],
+      "load_order": [
+        "vivid_worlds_og",
+        "national_dex_gen3",
+        "modern_spawns",
+        "woob_os",
+        "kanto_gear",
+        "play_nav",
+        "gen3-hd-sprites",
+        "g9-battle-sprites-gen3",
+        "cleaner_mod_options"
+      ],
+      "game_version": ">=0.4.18 <1.0.0",
+      "license": "MIT",
+      "thumbnail": "https://raw.githubusercontent.com/poooooby/wooble-carts/v1.0.1/carts/wooble_crystal_ds/label.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/wooble-carts/HEAD/README.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "Wooble's carts 1.0.1",
+        "prerelease": false,
+        "published_at": "2026-12-21T13:19:20Z",
+        "zip": {
+          "name": "wooble_crystal_ds-1.0.1.g1rcart",
+          "url": "https://github.com/poooooby/wooble-carts/releases/download/v1.0.1/wooble_crystal_ds-1.0.1.g1rcart",
+          "size": 318631
+        }
+      },
+      "update_check": "ok",
+      "first_release": "2026-12-21T01:12:29Z",
+      "last_release": "2026-12-21T13:19:20Z",
+      "downloads": {
+        "total": 2,
+        "as_of": "2026-12-21T15:51:23.396Z"
+      }
+    },
+    {
+      "folder": "poooooby@wooble_emerald",
+      "id": "wooble_emerald",
+      "title": "Wooble's Emerald",
+      "author": "Wooble",
+      "summary": "Emerald: all 1025 Pokémon, living worlds, Galar Rising raids, WoobOS and more. Add your own mods too.",
+      "version": "1.0.1",
+      "base": "emerald",
+      "seal": "open",
+      "shell": "#25a86e",
+      "tags": [
+        "wooble",
+        "emerald",
+        "gen 3",
+        "1025"
+      ],
+      "repo": "https://github.com/poooooby/wooble-carts",
+      "github": "poooooby/wooble-carts",
+      "automatic_version_check": true,
+      "mods": [
+        {
+          "id": "wilds_of_hoenn",
+          "source": "github",
+          "repo": "poooooby/wilds-of-hoenn",
+          "version": "2.4.0",
+          "sha256": "141a6adaa0a594da56b56930aa745dc8d8d4f2e8a648bdf8b77c28ee96dd812b"
+        },
+        {
+          "id": "national_dex_gen3",
+          "source": "github",
+          "repo": "poooooby/national_dex_gen3",
+          "version": "1.26.1",
+          "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343"
+        },
+        {
+          "id": "modern_spawns",
+          "source": "github",
+          "repo": "poooooby/g1r_modern_spawns",
+          "version": "0.23.0",
+          "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9"
+        },
+        {
+          "id": "woob_os",
+          "source": "github",
+          "repo": "poooooby/woob_os",
+          "version": "1.1.2",
+          "sha256": "13371c904fe1741682e75bc1a307458b081ec4e9236369c429ce97363943e807"
+        },
+        {
+          "id": "gen3-hd-sprites",
+          "source": "github",
+          "repo": "poooooby/gen3-hd-sprites",
+          "version": "0.19.2",
+          "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f"
+        },
+        {
+          "id": "g9-battle-sprites-gen3",
+          "source": "github",
+          "repo": "poooooby/g9-battle-sprites-gen3",
+          "version": "1.13.0",
+          "sha256": "787f5531eb593c0a5fb47c49ddf709332030267a140edcc04deceb54e8a93d60"
+        },
+        {
+          "id": "max_raids",
+          "source": "github",
+          "repo": "poooooby/max-raids",
+          "version": "1.2.5",
+          "sha256": "1a0ddbc0d018120aa336d9461f0d7ad17638926658aacba2255c836cd1b0f547"
+        },
+        {
+          "id": "cleaner_mod_options",
+          "source": "github",
+          "repo": "poooooby/cleaner-mod-options",
+          "version": "1.0.1",
+          "sha256": "6f7621fb721b9080ff84ebe1d1c54e3769909f5a31e6a7d5ebad2a28f103bd3f"
+        }
+      ],
+      "load_order": [
+        "wilds_of_hoenn",
+        "national_dex_gen3",
+        "modern_spawns",
+        "woob_os",
+        "gen3-hd-sprites",
+        "g9-battle-sprites-gen3",
+        "max_raids",
+        "cleaner_mod_options"
+      ],
+      "game_version": ">=0.4.18 <1.0.0",
+      "license": "MIT",
+      "thumbnail": "https://raw.githubusercontent.com/poooooby/wooble-carts/v1.0.1/carts/wooble_emerald/label.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/wooble-carts/HEAD/README.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "Wooble's carts 1.0.1",
+        "prerelease": false,
+        "published_at": "2026-12-21T13:19:20Z",
+        "zip": {
+          "name": "wooble_emerald-1.0.1.g1rcart",
+          "url": "https://github.com/poooooby/wooble-carts/releases/download/v1.0.1/wooble_emerald-1.0.1.g1rcart",
+          "size": 343294
+        }
+      },
+      "update_check": "ok",
+      "first_release": "2026-12-21T01:12:29Z",
+      "last_release": "2026-12-21T13:19:20Z",
+      "downloads": {
+        "total": 2,
+        "as_of": "2026-12-21T15:51:23.396Z"
+      }
+    },
+    {
+      "folder": "poooooby@wooble_emerald_ds",
+      "id": "wooble_emerald_ds",
+      "title": "Wooble's Emerald (DS)",
+      "author": "Wooble",
+      "summary": "Emerald: all 1025 Pokémon, living worlds, Galar Rising raids, WoobOS, plus Kanto Gear's second screen and NaviPlay.",
+      "version": "1.0.1",
+      "base": "emerald",
+      "seal": "open",
+      "shell": "#25a86e",
+      "finish": "holo",
+      "tags": [
+        "wooble",
+        "emerald",
+        "gen 3",
+        "1025",
+        "dual screen",
+        "kanto gear",
+        "naviplay"
+      ],
+      "repo": "https://github.com/poooooby/wooble-carts",
+      "github": "poooooby/wooble-carts",
+      "automatic_version_check": true,
+      "mods": [
+        {
+          "id": "wilds_of_hoenn",
+          "source": "github",
+          "repo": "poooooby/wilds-of-hoenn",
+          "version": "2.4.0",
+          "sha256": "141a6adaa0a594da56b56930aa745dc8d8d4f2e8a648bdf8b77c28ee96dd812b"
+        },
+        {
+          "id": "national_dex_gen3",
+          "source": "github",
+          "repo": "poooooby/national_dex_gen3",
+          "version": "1.26.1",
+          "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343"
+        },
+        {
+          "id": "modern_spawns",
+          "source": "github",
+          "repo": "poooooby/g1r_modern_spawns",
+          "version": "0.23.0",
+          "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9"
+        },
+        {
+          "id": "woob_os",
+          "source": "github",
+          "repo": "poooooby/woob_os",
+          "version": "1.1.2",
+          "sha256": "13371c904fe1741682e75bc1a307458b081ec4e9236369c429ce97363943e807"
+        },
+        {
+          "id": "kanto_gear",
+          "source": "github",
+          "repo": "AverageConsumer/kanto-gear",
+          "version": "4.6.5",
+          "sha256": "5fe8e3b4ba0ba9dd4738baa3cb49d952074733576e6f5809957213bad0cd83fc"
+        },
+        {
+          "id": "play_nav",
+          "source": "github",
+          "repo": "poooooby/PlayNav",
+          "version": "1.3.2",
+          "sha256": "5e408fbcaa3cb21f5f90a18a47ea185b4589a19384905773a0275c259f0e9dc8"
+        },
+        {
+          "id": "gen3-hd-sprites",
+          "source": "github",
+          "repo": "poooooby/gen3-hd-sprites",
+          "version": "0.19.2",
+          "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f"
+        },
+        {
+          "id": "g9-battle-sprites-gen3",
+          "source": "github",
+          "repo": "poooooby/g9-battle-sprites-gen3",
+          "version": "1.13.0",
+          "sha256": "787f5531eb593c0a5fb47c49ddf709332030267a140edcc04deceb54e8a93d60"
+        },
+        {
+          "id": "max_raids",
+          "source": "github",
+          "repo": "poooooby/max-raids",
+          "version": "1.2.5",
+          "sha256": "1a0ddbc0d018120aa336d9461f0d7ad17638926658aacba2255c836cd1b0f547"
+        },
+        {
+          "id": "cleaner_mod_options",
+          "source": "github",
+          "repo": "poooooby/cleaner-mod-options",
+          "version": "1.0.1",
+          "sha256": "6f7621fb721b9080ff84ebe1d1c54e3769909f5a31e6a7d5ebad2a28f103bd3f"
+        }
+      ],
+      "load_order": [
+        "wilds_of_hoenn",
+        "national_dex_gen3",
+        "modern_spawns",
+        "woob_os",
+        "kanto_gear",
+        "play_nav",
+        "gen3-hd-sprites",
+        "g9-battle-sprites-gen3",
+        "max_raids",
+        "cleaner_mod_options"
+      ],
+      "game_version": ">=0.4.18 <1.0.0",
+      "license": "MIT",
+      "thumbnail": "https://raw.githubusercontent.com/poooooby/wooble-carts/v1.0.1/carts/wooble_emerald_ds/label.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/wooble-carts/HEAD/README.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "Wooble's carts 1.0.1",
+        "prerelease": false,
+        "published_at": "2026-12-21T13:19:20Z",
+        "zip": {
+          "name": "wooble_emerald_ds-1.0.1.g1rcart",
+          "url": "https://github.com/poooooby/wooble-carts/releases/download/v1.0.1/wooble_emerald_ds-1.0.1.g1rcart",
+          "size": 298781
+        }
+      },
+      "update_check": "ok",
+      "first_release": "2026-12-21T01:12:29Z",
+      "last_release": "2026-12-21T13:19:20Z",
+      "downloads": {
+        "total": 3,
+        "as_of": "2026-12-21T15:51:23.396Z"
+      }
+    },
+    {
+      "folder": "poooooby@wooble_firered",
+      "id": "wooble_firered",
+      "title": "Wooble's FireRed",
+      "author": "Wooble",
+      "summary": "FireRed: all 1025 Pokémon, living worlds, Galar Rising raids, WoobOS and more. Add your own mods too.",
+      "version": "1.0.1",
+      "base": "firered",
+      "seal": "open",
+      "shell": "#e8552e",
+      "tags": [
+        "wooble",
+        "firered",
+        "gen 3",
+        "1025"
+      ],
+      "repo": "https://github.com/poooooby/wooble-carts",
+      "github": "poooooby/wooble-carts",
+      "automatic_version_check": true,
+      "mods": [
+        {
+          "id": "wilds_of_hoenn",
+          "source": "github",
+          "repo": "poooooby/wilds-of-hoenn",
+          "version": "2.4.0",
+          "sha256": "141a6adaa0a594da56b56930aa745dc8d8d4f2e8a648bdf8b77c28ee96dd812b"
+        },
+        {
+          "id": "national_dex_gen3",
+          "source": "github",
+          "repo": "poooooby/national_dex_gen3",
+          "version": "1.26.1",
+          "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343"
+        },
+        {
+          "id": "modern_spawns",
+          "source": "github",
+          "repo": "poooooby/g1r_modern_spawns",
+          "version": "0.23.0",
+          "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9"
+        },
+        {
+          "id": "woob_os",
+          "source": "github",
+          "repo": "poooooby/woob_os",
+          "version": "1.1.2",
+          "sha256": "13371c904fe1741682e75bc1a307458b081ec4e9236369c429ce97363943e807"
+        },
+        {
+          "id": "gen3-hd-sprites",
+          "source": "github",
+          "repo": "poooooby/gen3-hd-sprites",
+          "version": "0.19.2",
+          "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f"
+        },
+        {
+          "id": "g9-battle-sprites-gen3",
+          "source": "github",
+          "repo": "poooooby/g9-battle-sprites-gen3",
+          "version": "1.13.0",
+          "sha256": "787f5531eb593c0a5fb47c49ddf709332030267a140edcc04deceb54e8a93d60"
+        },
+        {
+          "id": "max_raids",
+          "source": "github",
+          "repo": "poooooby/max-raids",
+          "version": "1.2.5",
+          "sha256": "1a0ddbc0d018120aa336d9461f0d7ad17638926658aacba2255c836cd1b0f547"
+        },
+        {
+          "id": "cleaner_mod_options",
+          "source": "github",
+          "repo": "poooooby/cleaner-mod-options",
+          "version": "1.0.1",
+          "sha256": "6f7621fb721b9080ff84ebe1d1c54e3769909f5a31e6a7d5ebad2a28f103bd3f"
+        }
+      ],
+      "load_order": [
+        "wilds_of_hoenn",
+        "national_dex_gen3",
+        "modern_spawns",
+        "woob_os",
+        "gen3-hd-sprites",
+        "g9-battle-sprites-gen3",
+        "max_raids",
+        "cleaner_mod_options"
+      ],
+      "game_version": ">=0.4.18 <1.0.0",
+      "license": "MIT",
+      "thumbnail": "https://raw.githubusercontent.com/poooooby/wooble-carts/v1.0.1/carts/wooble_firered/label.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/wooble-carts/HEAD/README.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "Wooble's carts 1.0.1",
+        "prerelease": false,
+        "published_at": "2026-12-21T13:19:20Z",
+        "zip": {
+          "name": "wooble_firered-1.0.1.g1rcart",
+          "url": "https://github.com/poooooby/wooble-carts/releases/download/v1.0.1/wooble_firered-1.0.1.g1rcart",
+          "size": 318622
+        }
+      },
+      "update_check": "ok",
+      "first_release": "2026-12-21T01:12:29Z",
+      "last_release": "2026-12-21T13:19:20Z",
+      "downloads": {
+        "total": 2,
+        "as_of": "2026-12-21T15:51:23.396Z"
+      }
+    },
+    {
+      "folder": "poooooby@wooble_firered_ds",
+      "id": "wooble_firered_ds",
+      "title": "Wooble's FireRed (DS)",
+      "author": "Wooble",
+      "summary": "FireRed: all 1025 Pokémon, living worlds, Galar Rising raids, WoobOS, plus Kanto Gear's second screen and NaviPlay.",
+      "version": "1.0.1",
+      "base": "firered",
+      "seal": "open",
+      "shell": "#e8552e",
+      "finish": "holo",
+      "tags": [
+        "wooble",
+        "firered",
+        "gen 3",
+        "1025",
+        "dual screen",
+        "kanto gear",
+        "naviplay"
+      ],
+      "repo": "https://github.com/poooooby/wooble-carts",
+      "github": "poooooby/wooble-carts",
+      "automatic_version_check": true,
+      "mods": [
+        {
+          "id": "wilds_of_hoenn",
+          "source": "github",
+          "repo": "poooooby/wilds-of-hoenn",
+          "version": "2.4.0",
+          "sha256": "141a6adaa0a594da56b56930aa745dc8d8d4f2e8a648bdf8b77c28ee96dd812b"
+        },
+        {
+          "id": "national_dex_gen3",
+          "source": "github",
+          "repo": "poooooby/national_dex_gen3",
+          "version": "1.26.1",
+          "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343"
+        },
+        {
+          "id": "modern_spawns",
+          "source": "github",
+          "repo": "poooooby/g1r_modern_spawns",
+          "version": "0.23.0",
+          "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9"
+        },
+        {
+          "id": "woob_os",
+          "source": "github",
+          "repo": "poooooby/woob_os",
+          "version": "1.1.2",
+          "sha256": "13371c904fe1741682e75bc1a307458b081ec4e9236369c429ce97363943e807"
+        },
+        {
+          "id": "kanto_gear",
+          "source": "github",
+          "repo": "AverageConsumer/kanto-gear",
+          "version": "4.6.5",
+          "sha256": "5fe8e3b4ba0ba9dd4738baa3cb49d952074733576e6f5809957213bad0cd83fc"
+        },
+        {
+          "id": "play_nav",
+          "source": "github",
+          "repo": "poooooby/PlayNav",
+          "version": "1.3.2",
+          "sha256": "5e408fbcaa3cb21f5f90a18a47ea185b4589a19384905773a0275c259f0e9dc8"
+        },
+        {
+          "id": "gen3-hd-sprites",
+          "source": "github",
+          "repo": "poooooby/gen3-hd-sprites",
+          "version": "0.19.2",
+          "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f"
+        },
+        {
+          "id": "g9-battle-sprites-gen3",
+          "source": "github",
+          "repo": "poooooby/g9-battle-sprites-gen3",
+          "version": "1.13.0",
+          "sha256": "787f5531eb593c0a5fb47c49ddf709332030267a140edcc04deceb54e8a93d60"
+        },
+        {
+          "id": "max_raids",
+          "source": "github",
+          "repo": "poooooby/max-raids",
+          "version": "1.2.5",
+          "sha256": "1a0ddbc0d018120aa336d9461f0d7ad17638926658aacba2255c836cd1b0f547"
+        },
+        {
+          "id": "cleaner_mod_options",
+          "source": "github",
+          "repo": "poooooby/cleaner-mod-options",
+          "version": "1.0.1",
+          "sha256": "6f7621fb721b9080ff84ebe1d1c54e3769909f5a31e6a7d5ebad2a28f103bd3f"
+        }
+      ],
+      "load_order": [
+        "wilds_of_hoenn",
+        "national_dex_gen3",
+        "modern_spawns",
+        "woob_os",
+        "kanto_gear",
+        "play_nav",
+        "gen3-hd-sprites",
+        "g9-battle-sprites-gen3",
+        "max_raids",
+        "cleaner_mod_options"
+      ],
+      "game_version": ">=0.4.18 <1.0.0",
+      "license": "MIT",
+      "thumbnail": "https://raw.githubusercontent.com/poooooby/wooble-carts/v1.0.1/carts/wooble_firered_ds/label.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/wooble-carts/HEAD/README.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "Wooble's carts 1.0.1",
+        "prerelease": false,
+        "published_at": "2026-12-21T13:19:20Z",
+        "zip": {
+          "name": "wooble_firered_ds-1.0.1.g1rcart",
+          "url": "https://github.com/poooooby/wooble-carts/releases/download/v1.0.1/wooble_firered_ds-1.0.1.g1rcart",
+          "size": 329997
+        }
+      },
+      "update_check": "ok",
+      "first_release": "2026-12-21T01:12:29Z",
+      "last_release": "2026-12-21T13:19:20Z",
+      "downloads": {
+        "total": 2,
+        "as_of": "2026-12-21T15:51:23.396Z"
+      }
+    },
+    {
+      "folder": "poooooby@wooble_gold",
+      "id": "wooble_gold",
+      "title": "Wooble's Gold",
+      "author": "Wooble",
+      "summary": "Gold: all 1025 Pokémon, living worlds, WoobOS and more. Add your own mods too.",
+      "version": "1.0.1",
+      "base": "gold",
+      "seal": "open",
+      "shell": "#c9a23a",
+      "tags": [
+        "wooble",
+        "gold",
+        "gen 2",
+        "1025"
+      ],
+      "repo": "https://github.com/poooooby/wooble-carts",
+      "github": "poooooby/wooble-carts",
+      "automatic_version_check": true,
+      "mods": [
+        {
+          "id": "vivid_worlds_og",
+          "source": "github",
+          "repo": "poooooby/vivid-worlds-og",
+          "version": "1.3.3",
+          "sha256": "b2f50f0369dca3ae9a66c7edf5c96c102ae15d6f8bd3d07407f052a116123994"
+        },
+        {
+          "id": "national_dex_gen3",
+          "source": "github",
+          "repo": "poooooby/national_dex_gen3",
+          "version": "1.26.1",
+          "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343"
+        },
+        {
+          "id": "modern_spawns",
+          "source": "github",
+          "repo": "poooooby/g1r_modern_spawns",
+          "version": "0.23.0",
+          "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9"
+        },
+        {
+          "id": "woob_os",
+          "source": "github",
+          "repo": "poooooby/woob_os",
+          "version": "1.1.2",
+          "sha256": "13371c904fe1741682e75bc1a307458b081ec4e9236369c429ce97363943e807"
+        },
+        {
+          "id": "gen3-hd-sprites",
+          "source": "github",
+          "repo": "poooooby/gen3-hd-sprites",
+          "version": "0.19.2",
+          "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f"
+        },
+        {
+          "id": "g9-battle-sprites-gen3",
+          "source": "github",
+          "repo": "poooooby/g9-battle-sprites-gen3",
+          "version": "1.13.0",
+          "sha256": "787f5531eb593c0a5fb47c49ddf709332030267a140edcc04deceb54e8a93d60"
+        },
+        {
+          "id": "cleaner_mod_options",
+          "source": "github",
+          "repo": "poooooby/cleaner-mod-options",
+          "version": "1.0.1",
+          "sha256": "6f7621fb721b9080ff84ebe1d1c54e3769909f5a31e6a7d5ebad2a28f103bd3f"
+        }
+      ],
+      "load_order": [
+        "vivid_worlds_og",
+        "national_dex_gen3",
+        "modern_spawns",
+        "woob_os",
+        "gen3-hd-sprites",
+        "g9-battle-sprites-gen3",
+        "cleaner_mod_options"
+      ],
+      "game_version": ">=0.4.18 <1.0.0",
+      "license": "MIT",
+      "thumbnail": "https://raw.githubusercontent.com/poooooby/wooble-carts/v1.0.1/carts/wooble_gold/label.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/wooble-carts/HEAD/README.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "Wooble's carts 1.0.1",
+        "prerelease": false,
+        "published_at": "2026-12-21T13:19:20Z",
+        "zip": {
+          "name": "wooble_gold-1.0.1.g1rcart",
+          "url": "https://github.com/poooooby/wooble-carts/releases/download/v1.0.1/wooble_gold-1.0.1.g1rcart",
+          "size": 329695
+        }
+      },
+      "update_check": "ok",
+      "first_release": "2026-12-21T01:12:29Z",
+      "last_release": "2026-12-21T13:19:20Z",
+      "downloads": {
+        "total": 2,
+        "as_of": "2026-12-21T15:51:23.396Z"
+      }
+    },
+    {
+      "folder": "poooooby@wooble_gold_ds",
+      "id": "wooble_gold_ds",
+      "title": "Wooble's Gold (DS)",
+      "author": "Wooble",
+      "summary": "Gold: all 1025 Pokémon, living worlds, WoobOS, plus Kanto Gear's second screen and NaviPlay. Add your own mods too.",
+      "version": "1.0.1",
+      "base": "gold",
+      "seal": "open",
+      "shell": "#c9a23a",
+      "finish": "holo",
+      "tags": [
+        "wooble",
+        "gold",
+        "gen 2",
+        "1025",
+        "dual screen",
+        "kanto gear",
+        "naviplay"
+      ],
+      "repo": "https://github.com/poooooby/wooble-carts",
+      "github": "poooooby/wooble-carts",
+      "automatic_version_check": true,
+      "mods": [
+        {
+          "id": "vivid_worlds_og",
+          "source": "github",
+          "repo": "poooooby/vivid-worlds-og",
+          "version": "1.3.3",
+          "sha256": "b2f50f0369dca3ae9a66c7edf5c96c102ae15d6f8bd3d07407f052a116123994"
+        },
+        {
+          "id": "national_dex_gen3",
+          "source": "github",
+          "repo": "poooooby/national_dex_gen3",
+          "version": "1.26.1",
+          "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343"
+        },
+        {
+          "id": "modern_spawns",
+          "source": "github",
+          "repo": "poooooby/g1r_modern_spawns",
+          "version": "0.23.0",
+          "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9"
+        },
+        {
+          "id": "woob_os",
+          "source": "github",
+          "repo": "poooooby/woob_os",
+          "version": "1.1.2",
+          "sha256": "13371c904fe1741682e75bc1a307458b081ec4e9236369c429ce97363943e807"
+        },
+        {
+          "id": "kanto_gear",
+          "source": "github",
+          "repo": "AverageConsumer/kanto-gear",
+          "version": "4.6.5",
+          "sha256": "5fe8e3b4ba0ba9dd4738baa3cb49d952074733576e6f5809957213bad0cd83fc"
+        },
+        {
+          "id": "play_nav",
+          "source": "github",
+          "repo": "poooooby/PlayNav",
+          "version": "1.3.2",
+          "sha256": "5e408fbcaa3cb21f5f90a18a47ea185b4589a19384905773a0275c259f0e9dc8"
+        },
+        {
+          "id": "gen3-hd-sprites",
+          "source": "github",
+          "repo": "poooooby/gen3-hd-sprites",
+          "version": "0.19.2",
+          "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f"
+        },
+        {
+          "id": "g9-battle-sprites-gen3",
+          "source": "github",
+          "repo": "poooooby/g9-battle-sprites-gen3",
+          "version": "1.13.0",
+          "sha256": "787f5531eb593c0a5fb47c49ddf709332030267a140edcc04deceb54e8a93d60"
+        },
+        {
+          "id": "cleaner_mod_options",
+          "source": "github",
+          "repo": "poooooby/cleaner-mod-options",
+          "version": "1.0.1",
+          "sha256": "6f7621fb721b9080ff84ebe1d1c54e3769909f5a31e6a7d5ebad2a28f103bd3f"
+        }
+      ],
+      "load_order": [
+        "vivid_worlds_og",
+        "national_dex_gen3",
+        "modern_spawns",
+        "woob_os",
+        "kanto_gear",
+        "play_nav",
+        "gen3-hd-sprites",
+        "g9-battle-sprites-gen3",
+        "cleaner_mod_options"
+      ],
+      "game_version": ">=0.4.18 <1.0.0",
+      "license": "MIT",
+      "thumbnail": "https://raw.githubusercontent.com/poooooby/wooble-carts/v1.0.1/carts/wooble_gold_ds/label.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/wooble-carts/HEAD/README.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "Wooble's carts 1.0.1",
+        "prerelease": false,
+        "published_at": "2026-12-21T13:19:20Z",
+        "zip": {
+          "name": "wooble_gold_ds-1.0.1.g1rcart",
+          "url": "https://github.com/poooooby/wooble-carts/releases/download/v1.0.1/wooble_gold_ds-1.0.1.g1rcart",
+          "size": 308059
+        }
+      },
+      "update_check": "ok",
+      "first_release": "2026-12-21T01:12:29Z",
+      "last_release": "2026-12-21T13:19:20Z",
+      "downloads": {
+        "total": 2,
+        "as_of": "2026-12-21T15:51:23.396Z"
+      }
+    },
+    {
+      "folder": "poooooby@wooble_leafgreen",
+      "id": "wooble_leafgreen",
+      "title": "Wooble's LeafGreen",
+      "author": "Wooble",
+      "summary": "LeafGreen: all 1025 Pokémon, living worlds, Galar Rising raids, WoobOS and more. Add your own mods too.",
+      "version": "1.0.1",
+      "base": "leafgreen",
+      "seal": "open",
+      "shell": "#4fb85a",
+      "tags": [
+        "wooble",
+        "leafgreen",
+        "gen 3",
+        "1025"
+      ],
+      "repo": "https://github.com/poooooby/wooble-carts",
+      "github": "poooooby/wooble-carts",
+      "automatic_version_check": true,
+      "mods": [
+        {
+          "id": "wilds_of_hoenn",
+          "source": "github",
+          "repo": "poooooby/wilds-of-hoenn",
+          "version": "2.4.0",
+          "sha256": "141a6adaa0a594da56b56930aa745dc8d8d4f2e8a648bdf8b77c28ee96dd812b"
+        },
+        {
+          "id": "national_dex_gen3",
+          "source": "github",
+          "repo": "poooooby/national_dex_gen3",
+          "version": "1.26.1",
+          "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343"
+        },
+        {
+          "id": "modern_spawns",
+          "source": "github",
+          "repo": "poooooby/g1r_modern_spawns",
+          "version": "0.23.0",
+          "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9"
+        },
+        {
+          "id": "woob_os",
+          "source": "github",
+          "repo": "poooooby/woob_os",
+          "version": "1.1.2",
+          "sha256": "13371c904fe1741682e75bc1a307458b081ec4e9236369c429ce97363943e807"
+        },
+        {
+          "id": "gen3-hd-sprites",
+          "source": "github",
+          "repo": "poooooby/gen3-hd-sprites",
+          "version": "0.19.2",
+          "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f"
+        },
+        {
+          "id": "g9-battle-sprites-gen3",
+          "source": "github",
+          "repo": "poooooby/g9-battle-sprites-gen3",
+          "version": "1.13.0",
+          "sha256": "787f5531eb593c0a5fb47c49ddf709332030267a140edcc04deceb54e8a93d60"
+        },
+        {
+          "id": "max_raids",
+          "source": "github",
+          "repo": "poooooby/max-raids",
+          "version": "1.2.5",
+          "sha256": "1a0ddbc0d018120aa336d9461f0d7ad17638926658aacba2255c836cd1b0f547"
+        },
+        {
+          "id": "cleaner_mod_options",
+          "source": "github",
+          "repo": "poooooby/cleaner-mod-options",
+          "version": "1.0.1",
+          "sha256": "6f7621fb721b9080ff84ebe1d1c54e3769909f5a31e6a7d5ebad2a28f103bd3f"
+        }
+      ],
+      "load_order": [
+        "wilds_of_hoenn",
+        "national_dex_gen3",
+        "modern_spawns",
+        "woob_os",
+        "gen3-hd-sprites",
+        "g9-battle-sprites-gen3",
+        "max_raids",
+        "cleaner_mod_options"
+      ],
+      "game_version": ">=0.4.18 <1.0.0",
+      "license": "MIT",
+      "thumbnail": "https://raw.githubusercontent.com/poooooby/wooble-carts/v1.0.1/carts/wooble_leafgreen/label.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/wooble-carts/HEAD/README.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "Wooble's carts 1.0.1",
+        "prerelease": false,
+        "published_at": "2026-12-21T13:19:20Z",
+        "zip": {
+          "name": "wooble_leafgreen-1.0.1.g1rcart",
+          "url": "https://github.com/poooooby/wooble-carts/releases/download/v1.0.1/wooble_leafgreen-1.0.1.g1rcart",
+          "size": 327858
+        }
+      },
+      "update_check": "ok",
+      "first_release": "2026-12-21T01:12:29Z",
+      "last_release": "2026-12-21T13:19:20Z",
+      "downloads": {
+        "total": 2,
+        "as_of": "2026-12-21T15:51:23.396Z"
+      }
+    },
+    {
+      "folder": "poooooby@wooble_leafgreen_ds",
+      "id": "wooble_leafgreen_ds",
+      "title": "Wooble's LeafGreen (DS)",
+      "author": "Wooble",
+      "summary": "LeafGreen: all 1025 Pokémon, living worlds, Galar Rising raids, WoobOS, plus Kanto Gear's second screen and NaviPlay.",
+      "version": "1.0.1",
+      "base": "leafgreen",
+      "seal": "open",
+      "shell": "#4fb85a",
+      "finish": "holo",
+      "tags": [
+        "wooble",
+        "leafgreen",
+        "gen 3",
+        "1025",
+        "dual screen",
+        "kanto gear",
+        "naviplay"
+      ],
+      "repo": "https://github.com/poooooby/wooble-carts",
+      "github": "poooooby/wooble-carts",
+      "automatic_version_check": true,
+      "mods": [
+        {
+          "id": "wilds_of_hoenn",
+          "source": "github",
+          "repo": "poooooby/wilds-of-hoenn",
+          "version": "2.4.0",
+          "sha256": "141a6adaa0a594da56b56930aa745dc8d8d4f2e8a648bdf8b77c28ee96dd812b"
+        },
+        {
+          "id": "national_dex_gen3",
+          "source": "github",
+          "repo": "poooooby/national_dex_gen3",
+          "version": "1.26.1",
+          "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343"
+        },
+        {
+          "id": "modern_spawns",
+          "source": "github",
+          "repo": "poooooby/g1r_modern_spawns",
+          "version": "0.23.0",
+          "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9"
+        },
+        {
+          "id": "woob_os",
+          "source": "github",
+          "repo": "poooooby/woob_os",
+          "version": "1.1.2",
+          "sha256": "13371c904fe1741682e75bc1a307458b081ec4e9236369c429ce97363943e807"
+        },
+        {
+          "id": "kanto_gear",
+          "source": "github",
+          "repo": "AverageConsumer/kanto-gear",
+          "version": "4.6.5",
+          "sha256": "5fe8e3b4ba0ba9dd4738baa3cb49d952074733576e6f5809957213bad0cd83fc"
+        },
+        {
+          "id": "play_nav",
+          "source": "github",
+          "repo": "poooooby/PlayNav",
+          "version": "1.3.2",
+          "sha256": "5e408fbcaa3cb21f5f90a18a47ea185b4589a19384905773a0275c259f0e9dc8"
+        },
+        {
+          "id": "gen3-hd-sprites",
+          "source": "github",
+          "repo": "poooooby/gen3-hd-sprites",
+          "version": "0.19.2",
+          "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f"
+        },
+        {
+          "id": "g9-battle-sprites-gen3",
+          "source": "github",
+          "repo": "poooooby/g9-battle-sprites-gen3",
+          "version": "1.13.0",
+          "sha256": "787f5531eb593c0a5fb47c49ddf709332030267a140edcc04deceb54e8a93d60"
+        },
+        {
+          "id": "max_raids",
+          "source": "github",
+          "repo": "poooooby/max-raids",
+          "version": "1.2.5",
+          "sha256": "1a0ddbc0d018120aa336d9461f0d7ad17638926658aacba2255c836cd1b0f547"
+        },
+        {
+          "id": "cleaner_mod_options",
+          "source": "github",
+          "repo": "poooooby/cleaner-mod-options",
+          "version": "1.0.1",
+          "sha256": "6f7621fb721b9080ff84ebe1d1c54e3769909f5a31e6a7d5ebad2a28f103bd3f"
+        }
+      ],
+      "load_order": [
+        "wilds_of_hoenn",
+        "national_dex_gen3",
+        "modern_spawns",
+        "woob_os",
+        "kanto_gear",
+        "play_nav",
+        "gen3-hd-sprites",
+        "g9-battle-sprites-gen3",
+        "max_raids",
+        "cleaner_mod_options"
+      ],
+      "game_version": ">=0.4.18 <1.0.0",
+      "license": "MIT",
+      "thumbnail": "https://raw.githubusercontent.com/poooooby/wooble-carts/v1.0.1/carts/wooble_leafgreen_ds/label.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/wooble-carts/HEAD/README.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "Wooble's carts 1.0.1",
+        "prerelease": false,
+        "published_at": "2026-12-21T13:19:20Z",
+        "zip": {
+          "name": "wooble_leafgreen_ds-1.0.1.g1rcart",
+          "url": "https://github.com/poooooby/wooble-carts/releases/download/v1.0.1/wooble_leafgreen_ds-1.0.1.g1rcart",
+          "size": 339353
+        }
+      },
+      "update_check": "ok",
+      "first_release": "2026-12-21T01:12:29Z",
+      "last_release": "2026-12-21T13:19:20Z",
+      "downloads": {
+        "total": 2,
+        "as_of": "2026-12-21T15:51:23.396Z"
+      }
+    },
+    {
+      "folder": "poooooby@wooble_red",
+      "id": "wooble_red",
+      "title": "Wooble's Red",
+      "author": "Wooble",
+      "summary": "Red: all 1025 Pokémon, living worlds, WoobOS and more. Add your own mods too.",
+      "version": "1.0.1",
+      "base": "red",
+      "seal": "open",
+      "shell": "#c8322c",
+      "tags": [
+        "wooble",
+        "red",
+        "gen 1",
+        "1025"
+      ],
+      "repo": "https://github.com/poooooby/wooble-carts",
+      "github": "poooooby/wooble-carts",
+      "automatic_version_check": true,
+      "mods": [
+        {
+          "id": "vivid_worlds_og",
+          "source": "github",
+          "repo": "poooooby/vivid-worlds-og",
+          "version": "1.3.3",
+          "sha256": "b2f50f0369dca3ae9a66c7edf5c96c102ae15d6f8bd3d07407f052a116123994"
+        },
+        {
+          "id": "national_dex_gen3",
+          "source": "github",
+          "repo": "poooooby/national_dex_gen3",
+          "version": "1.26.1",
+          "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343"
+        },
+        {
+          "id": "modern_spawns",
+          "source": "github",
+          "repo": "poooooby/g1r_modern_spawns",
+          "version": "0.23.0",
+          "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9"
+        },
+        {
+          "id": "woob_os",
+          "source": "github",
+          "repo": "poooooby/woob_os",
+          "version": "1.1.2",
+          "sha256": "13371c904fe1741682e75bc1a307458b081ec4e9236369c429ce97363943e807"
+        },
+        {
+          "id": "gen3-hd-sprites",
+          "source": "github",
+          "repo": "poooooby/gen3-hd-sprites",
+          "version": "0.19.2",
+          "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f"
+        },
+        {
+          "id": "g9-battle-sprites-gen3",
+          "source": "github",
+          "repo": "poooooby/g9-battle-sprites-gen3",
+          "version": "1.13.0",
+          "sha256": "787f5531eb593c0a5fb47c49ddf709332030267a140edcc04deceb54e8a93d60"
+        },
+        {
+          "id": "cleaner_mod_options",
+          "source": "github",
+          "repo": "poooooby/cleaner-mod-options",
+          "version": "1.0.1",
+          "sha256": "6f7621fb721b9080ff84ebe1d1c54e3769909f5a31e6a7d5ebad2a28f103bd3f"
+        }
+      ],
+      "load_order": [
+        "vivid_worlds_og",
+        "national_dex_gen3",
+        "modern_spawns",
+        "woob_os",
+        "gen3-hd-sprites",
+        "g9-battle-sprites-gen3",
+        "cleaner_mod_options"
+      ],
+      "game_version": ">=0.4.18 <1.0.0",
+      "license": "MIT",
+      "thumbnail": "https://raw.githubusercontent.com/poooooby/wooble-carts/v1.0.1/carts/wooble_red/label.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/wooble-carts/HEAD/README.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "Wooble's carts 1.0.1",
+        "prerelease": false,
+        "published_at": "2026-12-21T13:19:20Z",
+        "zip": {
+          "name": "wooble_red-1.0.1.g1rcart",
+          "url": "https://github.com/poooooby/wooble-carts/releases/download/v1.0.1/wooble_red-1.0.1.g1rcart",
+          "size": 311483
+        }
+      },
+      "update_check": "ok",
+      "first_release": "2026-12-21T01:12:29Z",
+      "last_release": "2026-12-21T13:19:20Z",
+      "downloads": {
+        "total": 3,
+        "as_of": "2026-12-21T15:51:23.396Z"
+      }
+    },
+    {
+      "folder": "poooooby@wooble_red_ds",
+      "id": "wooble_red_ds",
+      "title": "Wooble's Red (DS)",
+      "author": "Wooble",
+      "summary": "Red: all 1025 Pokémon, living worlds, WoobOS, plus Kanto Gear's second screen and NaviPlay. Add your own mods too.",
+      "version": "1.0.1",
+      "base": "red",
+      "seal": "open",
+      "shell": "#c8322c",
+      "finish": "holo",
+      "tags": [
+        "wooble",
+        "red",
+        "gen 1",
+        "1025",
+        "dual screen",
+        "kanto gear",
+        "naviplay"
+      ],
+      "repo": "https://github.com/poooooby/wooble-carts",
+      "github": "poooooby/wooble-carts",
+      "automatic_version_check": true,
+      "mods": [
+        {
+          "id": "vivid_worlds_og",
+          "source": "github",
+          "repo": "poooooby/vivid-worlds-og",
+          "version": "1.3.3",
+          "sha256": "b2f50f0369dca3ae9a66c7edf5c96c102ae15d6f8bd3d07407f052a116123994"
+        },
+        {
+          "id": "national_dex_gen3",
+          "source": "github",
+          "repo": "poooooby/national_dex_gen3",
+          "version": "1.26.1",
+          "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343"
+        },
+        {
+          "id": "modern_spawns",
+          "source": "github",
+          "repo": "poooooby/g1r_modern_spawns",
+          "version": "0.23.0",
+          "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9"
+        },
+        {
+          "id": "woob_os",
+          "source": "github",
+          "repo": "poooooby/woob_os",
+          "version": "1.1.2",
+          "sha256": "13371c904fe1741682e75bc1a307458b081ec4e9236369c429ce97363943e807"
+        },
+        {
+          "id": "kanto_gear",
+          "source": "github",
+          "repo": "AverageConsumer/kanto-gear",
+          "version": "4.6.5",
+          "sha256": "5fe8e3b4ba0ba9dd4738baa3cb49d952074733576e6f5809957213bad0cd83fc"
+        },
+        {
+          "id": "play_nav",
+          "source": "github",
+          "repo": "poooooby/PlayNav",
+          "version": "1.3.2",
+          "sha256": "5e408fbcaa3cb21f5f90a18a47ea185b4589a19384905773a0275c259f0e9dc8"
+        },
+        {
+          "id": "gen3-hd-sprites",
+          "source": "github",
+          "repo": "poooooby/gen3-hd-sprites",
+          "version": "0.19.2",
+          "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f"
+        },
+        {
+          "id": "g9-battle-sprites-gen3",
+          "source": "github",
+          "repo": "poooooby/g9-battle-sprites-gen3",
+          "version": "1.13.0",
+          "sha256": "787f5531eb593c0a5fb47c49ddf709332030267a140edcc04deceb54e8a93d60"
+        },
+        {
+          "id": "cleaner_mod_options",
+          "source": "github",
+          "repo": "poooooby/cleaner-mod-options",
+          "version": "1.0.1",
+          "sha256": "6f7621fb721b9080ff84ebe1d1c54e3769909f5a31e6a7d5ebad2a28f103bd3f"
+        }
+      ],
+      "load_order": [
+        "vivid_worlds_og",
+        "national_dex_gen3",
+        "modern_spawns",
+        "woob_os",
+        "kanto_gear",
+        "play_nav",
+        "gen3-hd-sprites",
+        "g9-battle-sprites-gen3",
+        "cleaner_mod_options"
+      ],
+      "game_version": ">=0.4.18 <1.0.0",
+      "license": "MIT",
+      "thumbnail": "https://raw.githubusercontent.com/poooooby/wooble-carts/v1.0.1/carts/wooble_red_ds/label.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/wooble-carts/HEAD/README.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "Wooble's carts 1.0.1",
+        "prerelease": false,
+        "published_at": "2026-12-21T13:19:20Z",
+        "zip": {
+          "name": "wooble_red_ds-1.0.1.g1rcart",
+          "url": "https://github.com/poooooby/wooble-carts/releases/download/v1.0.1/wooble_red_ds-1.0.1.g1rcart",
+          "size": 288579
+        }
+      },
+      "update_check": "ok",
+      "first_release": "2026-12-21T01:12:29Z",
+      "last_release": "2026-12-21T13:19:20Z",
+      "downloads": {
+        "total": 2,
+        "as_of": "2026-12-21T15:51:23.396Z"
+      }
+    },
+    {
+      "folder": "poooooby@wooble_ruby",
+      "id": "wooble_ruby",
+      "title": "Wooble's Ruby",
+      "author": "Wooble",
+      "summary": "Ruby: all 1025 Pokémon, living worlds, Galar Rising raids, WoobOS and more. Add your own mods too.",
+      "version": "1.0.1",
+      "base": "ruby",
+      "seal": "open",
+      "shell": "#c81e4e",
+      "tags": [
+        "wooble",
+        "ruby",
+        "gen 3",
+        "1025"
+      ],
+      "repo": "https://github.com/poooooby/wooble-carts",
+      "github": "poooooby/wooble-carts",
+      "automatic_version_check": true,
+      "mods": [
+        {
+          "id": "wilds_of_hoenn",
+          "source": "github",
+          "repo": "poooooby/wilds-of-hoenn",
+          "version": "2.4.0",
+          "sha256": "141a6adaa0a594da56b56930aa745dc8d8d4f2e8a648bdf8b77c28ee96dd812b"
+        },
+        {
+          "id": "national_dex_gen3",
+          "source": "github",
+          "repo": "poooooby/national_dex_gen3",
+          "version": "1.26.1",
+          "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343"
+        },
+        {
+          "id": "modern_spawns",
+          "source": "github",
+          "repo": "poooooby/g1r_modern_spawns",
+          "version": "0.23.0",
+          "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9"
+        },
+        {
+          "id": "woob_os",
+          "source": "github",
+          "repo": "poooooby/woob_os",
+          "version": "1.1.2",
+          "sha256": "13371c904fe1741682e75bc1a307458b081ec4e9236369c429ce97363943e807"
+        },
+        {
+          "id": "gen3-hd-sprites",
+          "source": "github",
+          "repo": "poooooby/gen3-hd-sprites",
+          "version": "0.19.2",
+          "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f"
+        },
+        {
+          "id": "g9-battle-sprites-gen3",
+          "source": "github",
+          "repo": "poooooby/g9-battle-sprites-gen3",
+          "version": "1.13.0",
+          "sha256": "787f5531eb593c0a5fb47c49ddf709332030267a140edcc04deceb54e8a93d60"
+        },
+        {
+          "id": "max_raids",
+          "source": "github",
+          "repo": "poooooby/max-raids",
+          "version": "1.2.5",
+          "sha256": "1a0ddbc0d018120aa336d9461f0d7ad17638926658aacba2255c836cd1b0f547"
+        },
+        {
+          "id": "cleaner_mod_options",
+          "source": "github",
+          "repo": "poooooby/cleaner-mod-options",
+          "version": "1.0.1",
+          "sha256": "6f7621fb721b9080ff84ebe1d1c54e3769909f5a31e6a7d5ebad2a28f103bd3f"
+        }
+      ],
+      "load_order": [
+        "wilds_of_hoenn",
+        "national_dex_gen3",
+        "modern_spawns",
+        "woob_os",
+        "gen3-hd-sprites",
+        "g9-battle-sprites-gen3",
+        "max_raids",
+        "cleaner_mod_options"
+      ],
+      "game_version": ">=0.4.18 <1.0.0",
+      "license": "MIT",
+      "thumbnail": "https://raw.githubusercontent.com/poooooby/wooble-carts/v1.0.1/carts/wooble_ruby/label.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/wooble-carts/HEAD/README.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "Wooble's carts 1.0.1",
+        "prerelease": false,
+        "published_at": "2026-12-21T13:19:20Z",
+        "zip": {
+          "name": "wooble_ruby-1.0.1.g1rcart",
+          "url": "https://github.com/poooooby/wooble-carts/releases/download/v1.0.1/wooble_ruby-1.0.1.g1rcart",
+          "size": 317314
+        }
+      },
+      "update_check": "ok",
+      "first_release": "2026-12-21T01:12:29Z",
+      "last_release": "2026-12-21T13:19:20Z",
+      "downloads": {
+        "total": 2,
+        "as_of": "2026-12-21T15:51:23.396Z"
+      }
+    },
+    {
+      "folder": "poooooby@wooble_ruby_ds",
+      "id": "wooble_ruby_ds",
+      "title": "Wooble's Ruby (DS)",
+      "author": "Wooble",
+      "summary": "Ruby: all 1025 Pokémon, living worlds, Galar Rising raids, WoobOS, plus Kanto Gear's second screen and NaviPlay.",
+      "version": "1.0.1",
+      "base": "ruby",
+      "seal": "open",
+      "shell": "#c81e4e",
+      "finish": "holo",
+      "tags": [
+        "wooble",
+        "ruby",
+        "gen 3",
+        "1025",
+        "dual screen",
+        "kanto gear",
+        "naviplay"
+      ],
+      "repo": "https://github.com/poooooby/wooble-carts",
+      "github": "poooooby/wooble-carts",
+      "automatic_version_check": true,
+      "mods": [
+        {
+          "id": "wilds_of_hoenn",
+          "source": "github",
+          "repo": "poooooby/wilds-of-hoenn",
+          "version": "2.4.0",
+          "sha256": "141a6adaa0a594da56b56930aa745dc8d8d4f2e8a648bdf8b77c28ee96dd812b"
+        },
+        {
+          "id": "national_dex_gen3",
+          "source": "github",
+          "repo": "poooooby/national_dex_gen3",
+          "version": "1.26.1",
+          "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343"
+        },
+        {
+          "id": "modern_spawns",
+          "source": "github",
+          "repo": "poooooby/g1r_modern_spawns",
+          "version": "0.23.0",
+          "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9"
+        },
+        {
+          "id": "woob_os",
+          "source": "github",
+          "repo": "poooooby/woob_os",
+          "version": "1.1.2",
+          "sha256": "13371c904fe1741682e75bc1a307458b081ec4e9236369c429ce97363943e807"
+        },
+        {
+          "id": "kanto_gear",
+          "source": "github",
+          "repo": "AverageConsumer/kanto-gear",
+          "version": "4.6.5",
+          "sha256": "5fe8e3b4ba0ba9dd4738baa3cb49d952074733576e6f5809957213bad0cd83fc"
+        },
+        {
+          "id": "play_nav",
+          "source": "github",
+          "repo": "poooooby/PlayNav",
+          "version": "1.3.2",
+          "sha256": "5e408fbcaa3cb21f5f90a18a47ea185b4589a19384905773a0275c259f0e9dc8"
+        },
+        {
+          "id": "gen3-hd-sprites",
+          "source": "github",
+          "repo": "poooooby/gen3-hd-sprites",
+          "version": "0.19.2",
+          "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f"
+        },
+        {
+          "id": "g9-battle-sprites-gen3",
+          "source": "github",
+          "repo": "poooooby/g9-battle-sprites-gen3",
+          "version": "1.13.0",
+          "sha256": "787f5531eb593c0a5fb47c49ddf709332030267a140edcc04deceb54e8a93d60"
+        },
+        {
+          "id": "max_raids",
+          "source": "github",
+          "repo": "poooooby/max-raids",
+          "version": "1.2.5",
+          "sha256": "1a0ddbc0d018120aa336d9461f0d7ad17638926658aacba2255c836cd1b0f547"
+        },
+        {
+          "id": "cleaner_mod_options",
+          "source": "github",
+          "repo": "poooooby/cleaner-mod-options",
+          "version": "1.0.1",
+          "sha256": "6f7621fb721b9080ff84ebe1d1c54e3769909f5a31e6a7d5ebad2a28f103bd3f"
+        }
+      ],
+      "load_order": [
+        "wilds_of_hoenn",
+        "national_dex_gen3",
+        "modern_spawns",
+        "woob_os",
+        "kanto_gear",
+        "play_nav",
+        "gen3-hd-sprites",
+        "g9-battle-sprites-gen3",
+        "max_raids",
+        "cleaner_mod_options"
+      ],
+      "game_version": ">=0.4.18 <1.0.0",
+      "license": "MIT",
+      "thumbnail": "https://raw.githubusercontent.com/poooooby/wooble-carts/v1.0.1/carts/wooble_ruby_ds/label.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/wooble-carts/HEAD/README.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "Wooble's carts 1.0.1",
+        "prerelease": false,
+        "published_at": "2026-12-21T13:19:20Z",
+        "zip": {
+          "name": "wooble_ruby_ds-1.0.1.g1rcart",
+          "url": "https://github.com/poooooby/wooble-carts/releases/download/v1.0.1/wooble_ruby_ds-1.0.1.g1rcart",
+          "size": 330397
+        }
+      },
+      "update_check": "ok",
+      "first_release": "2026-12-21T01:12:29Z",
+      "last_release": "2026-12-21T13:19:20Z",
+      "downloads": {
+        "total": 2,
+        "as_of": "2026-12-21T15:51:23.396Z"
+      }
+    },
+    {
+      "folder": "poooooby@wooble_sapphire",
+      "id": "wooble_sapphire",
+      "title": "Wooble's Sapphire",
+      "author": "Wooble",
+      "summary": "Sapphire: all 1025 Pokémon, living worlds, Galar Rising raids, WoobOS and more. Add your own mods too.",
+      "version": "1.0.1",
+      "base": "sapphire",
+      "seal": "open",
+      "shell": "#2a55c4",
+      "tags": [
+        "wooble",
+        "sapphire",
+        "gen 3",
+        "1025"
+      ],
+      "repo": "https://github.com/poooooby/wooble-carts",
+      "github": "poooooby/wooble-carts",
+      "automatic_version_check": true,
+      "mods": [
+        {
+          "id": "wilds_of_hoenn",
+          "source": "github",
+          "repo": "poooooby/wilds-of-hoenn",
+          "version": "2.4.0",
+          "sha256": "141a6adaa0a594da56b56930aa745dc8d8d4f2e8a648bdf8b77c28ee96dd812b"
+        },
+        {
+          "id": "national_dex_gen3",
+          "source": "github",
+          "repo": "poooooby/national_dex_gen3",
+          "version": "1.26.1",
+          "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343"
+        },
+        {
+          "id": "modern_spawns",
+          "source": "github",
+          "repo": "poooooby/g1r_modern_spawns",
+          "version": "0.23.0",
+          "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9"
+        },
+        {
+          "id": "woob_os",
+          "source": "github",
+          "repo": "poooooby/woob_os",
+          "version": "1.1.2",
+          "sha256": "13371c904fe1741682e75bc1a307458b081ec4e9236369c429ce97363943e807"
+        },
+        {
+          "id": "gen3-hd-sprites",
+          "source": "github",
+          "repo": "poooooby/gen3-hd-sprites",
+          "version": "0.19.2",
+          "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f"
+        },
+        {
+          "id": "g9-battle-sprites-gen3",
+          "source": "github",
+          "repo": "poooooby/g9-battle-sprites-gen3",
+          "version": "1.13.0",
+          "sha256": "787f5531eb593c0a5fb47c49ddf709332030267a140edcc04deceb54e8a93d60"
+        },
+        {
+          "id": "max_raids",
+          "source": "github",
+          "repo": "poooooby/max-raids",
+          "version": "1.2.5",
+          "sha256": "1a0ddbc0d018120aa336d9461f0d7ad17638926658aacba2255c836cd1b0f547"
+        },
+        {
+          "id": "cleaner_mod_options",
+          "source": "github",
+          "repo": "poooooby/cleaner-mod-options",
+          "version": "1.0.1",
+          "sha256": "6f7621fb721b9080ff84ebe1d1c54e3769909f5a31e6a7d5ebad2a28f103bd3f"
+        }
+      ],
+      "load_order": [
+        "wilds_of_hoenn",
+        "national_dex_gen3",
+        "modern_spawns",
+        "woob_os",
+        "gen3-hd-sprites",
+        "g9-battle-sprites-gen3",
+        "max_raids",
+        "cleaner_mod_options"
+      ],
+      "game_version": ">=0.4.18 <1.0.0",
+      "license": "MIT",
+      "thumbnail": "https://raw.githubusercontent.com/poooooby/wooble-carts/v1.0.1/carts/wooble_sapphire/label.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/wooble-carts/HEAD/README.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "Wooble's carts 1.0.1",
+        "prerelease": false,
+        "published_at": "2026-12-21T13:19:20Z",
+        "zip": {
+          "name": "wooble_sapphire-1.0.1.g1rcart",
+          "url": "https://github.com/poooooby/wooble-carts/releases/download/v1.0.1/wooble_sapphire-1.0.1.g1rcart",
+          "size": 319490
+        }
+      },
+      "update_check": "ok",
+      "first_release": "2026-12-21T01:12:29Z",
+      "last_release": "2026-12-21T13:19:20Z",
+      "downloads": {
+        "total": 2,
+        "as_of": "2026-12-21T15:51:23.396Z"
+      }
+    },
+    {
+      "folder": "poooooby@wooble_sapphire_ds",
+      "id": "wooble_sapphire_ds",
+      "title": "Wooble's Sapphire (DS)",
+      "author": "Wooble",
+      "summary": "Sapphire: all 1025 Pokémon, living worlds, Galar Rising raids, WoobOS, plus Kanto Gear's second screen and NaviPlay.",
+      "version": "1.0.1",
+      "base": "sapphire",
+      "seal": "open",
+      "shell": "#2a55c4",
+      "finish": "holo",
+      "tags": [
+        "wooble",
+        "sapphire",
+        "gen 3",
+        "1025",
+        "dual screen",
+        "kanto gear",
+        "naviplay"
+      ],
+      "repo": "https://github.com/poooooby/wooble-carts",
+      "github": "poooooby/wooble-carts",
+      "automatic_version_check": true,
+      "mods": [
+        {
+          "id": "wilds_of_hoenn",
+          "source": "github",
+          "repo": "poooooby/wilds-of-hoenn",
+          "version": "2.4.0",
+          "sha256": "141a6adaa0a594da56b56930aa745dc8d8d4f2e8a648bdf8b77c28ee96dd812b"
+        },
+        {
+          "id": "national_dex_gen3",
+          "source": "github",
+          "repo": "poooooby/national_dex_gen3",
+          "version": "1.26.1",
+          "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343"
+        },
+        {
+          "id": "modern_spawns",
+          "source": "github",
+          "repo": "poooooby/g1r_modern_spawns",
+          "version": "0.23.0",
+          "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9"
+        },
+        {
+          "id": "woob_os",
+          "source": "github",
+          "repo": "poooooby/woob_os",
+          "version": "1.1.2",
+          "sha256": "13371c904fe1741682e75bc1a307458b081ec4e9236369c429ce97363943e807"
+        },
+        {
+          "id": "kanto_gear",
+          "source": "github",
+          "repo": "AverageConsumer/kanto-gear",
+          "version": "4.6.5",
+          "sha256": "5fe8e3b4ba0ba9dd4738baa3cb49d952074733576e6f5809957213bad0cd83fc"
+        },
+        {
+          "id": "play_nav",
+          "source": "github",
+          "repo": "poooooby/PlayNav",
+          "version": "1.3.2",
+          "sha256": "5e408fbcaa3cb21f5f90a18a47ea185b4589a19384905773a0275c259f0e9dc8"
+        },
+        {
+          "id": "gen3-hd-sprites",
+          "source": "github",
+          "repo": "poooooby/gen3-hd-sprites",
+          "version": "0.19.2",
+          "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f"
+        },
+        {
+          "id": "g9-battle-sprites-gen3",
+          "source": "github",
+          "repo": "poooooby/g9-battle-sprites-gen3",
+          "version": "1.13.0",
+          "sha256": "787f5531eb593c0a5fb47c49ddf709332030267a140edcc04deceb54e8a93d60"
+        },
+        {
+          "id": "max_raids",
+          "source": "github",
+          "repo": "poooooby/max-raids",
+          "version": "1.2.5",
+          "sha256": "1a0ddbc0d018120aa336d9461f0d7ad17638926658aacba2255c836cd1b0f547"
+        },
+        {
+          "id": "cleaner_mod_options",
+          "source": "github",
+          "repo": "poooooby/cleaner-mod-options",
+          "version": "1.0.1",
+          "sha256": "6f7621fb721b9080ff84ebe1d1c54e3769909f5a31e6a7d5ebad2a28f103bd3f"
+        }
+      ],
+      "load_order": [
+        "wilds_of_hoenn",
+        "national_dex_gen3",
+        "modern_spawns",
+        "woob_os",
+        "kanto_gear",
+        "play_nav",
+        "gen3-hd-sprites",
+        "g9-battle-sprites-gen3",
+        "max_raids",
+        "cleaner_mod_options"
+      ],
+      "game_version": ">=0.4.18 <1.0.0",
+      "license": "MIT",
+      "thumbnail": "https://raw.githubusercontent.com/poooooby/wooble-carts/v1.0.1/carts/wooble_sapphire_ds/label.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/wooble-carts/HEAD/README.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "Wooble's carts 1.0.1",
+        "prerelease": false,
+        "published_at": "2026-12-21T13:19:20Z",
+        "zip": {
+          "name": "wooble_sapphire_ds-1.0.1.g1rcart",
+          "url": "https://github.com/poooooby/wooble-carts/releases/download/v1.0.1/wooble_sapphire_ds-1.0.1.g1rcart",
+          "size": 332365
+        }
+      },
+      "update_check": "ok",
+      "first_release": "2026-12-21T01:12:29Z",
+      "last_release": "2026-12-21T13:19:20Z",
+      "downloads": {
+        "total": 2,
+        "as_of": "2026-12-21T15:51:23.396Z"
+      }
+    },
+    {
+      "folder": "poooooby@wooble_silver",
+      "id": "wooble_silver",
+      "title": "Wooble's Silver",
+      "author": "Wooble",
+      "summary": "Silver: all 1025 Pokémon, living worlds, WoobOS and more. Add your own mods too.",
+      "version": "1.0.1",
+      "base": "silver",
+      "seal": "open",
+      "shell": "#aab3c4",
+      "tags": [
+        "wooble",
+        "silver",
+        "gen 2",
+        "1025"
+      ],
+      "repo": "https://github.com/poooooby/wooble-carts",
+      "github": "poooooby/wooble-carts",
+      "automatic_version_check": true,
+      "mods": [
+        {
+          "id": "vivid_worlds_og",
+          "source": "github",
+          "repo": "poooooby/vivid-worlds-og",
+          "version": "1.3.3",
+          "sha256": "b2f50f0369dca3ae9a66c7edf5c96c102ae15d6f8bd3d07407f052a116123994"
+        },
+        {
+          "id": "national_dex_gen3",
+          "source": "github",
+          "repo": "poooooby/national_dex_gen3",
+          "version": "1.26.1",
+          "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343"
+        },
+        {
+          "id": "modern_spawns",
+          "source": "github",
+          "repo": "poooooby/g1r_modern_spawns",
+          "version": "0.23.0",
+          "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9"
+        },
+        {
+          "id": "woob_os",
+          "source": "github",
+          "repo": "poooooby/woob_os",
+          "version": "1.1.2",
+          "sha256": "13371c904fe1741682e75bc1a307458b081ec4e9236369c429ce97363943e807"
+        },
+        {
+          "id": "gen3-hd-sprites",
+          "source": "github",
+          "repo": "poooooby/gen3-hd-sprites",
+          "version": "0.19.2",
+          "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f"
+        },
+        {
+          "id": "g9-battle-sprites-gen3",
+          "source": "github",
+          "repo": "poooooby/g9-battle-sprites-gen3",
+          "version": "1.13.0",
+          "sha256": "787f5531eb593c0a5fb47c49ddf709332030267a140edcc04deceb54e8a93d60"
+        },
+        {
+          "id": "cleaner_mod_options",
+          "source": "github",
+          "repo": "poooooby/cleaner-mod-options",
+          "version": "1.0.1",
+          "sha256": "6f7621fb721b9080ff84ebe1d1c54e3769909f5a31e6a7d5ebad2a28f103bd3f"
+        }
+      ],
+      "load_order": [
+        "vivid_worlds_og",
+        "national_dex_gen3",
+        "modern_spawns",
+        "woob_os",
+        "gen3-hd-sprites",
+        "g9-battle-sprites-gen3",
+        "cleaner_mod_options"
+      ],
+      "game_version": ">=0.4.18 <1.0.0",
+      "license": "MIT",
+      "thumbnail": "https://raw.githubusercontent.com/poooooby/wooble-carts/v1.0.1/carts/wooble_silver/label.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/wooble-carts/HEAD/README.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "Wooble's carts 1.0.1",
+        "prerelease": false,
+        "published_at": "2026-12-21T13:19:20Z",
+        "zip": {
+          "name": "wooble_silver-1.0.1.g1rcart",
+          "url": "https://github.com/poooooby/wooble-carts/releases/download/v1.0.1/wooble_silver-1.0.1.g1rcart",
+          "size": 225715
+        }
+      },
+      "update_check": "ok",
+      "first_release": "2026-12-21T01:12:29Z",
+      "last_release": "2026-12-21T13:19:20Z",
+      "downloads": {
+        "total": 2,
+        "as_of": "2026-12-21T15:51:23.396Z"
+      }
+    },
+    {
+      "folder": "poooooby@wooble_silver_ds",
+      "id": "wooble_silver_ds",
+      "title": "Wooble's Silver (DS)",
+      "author": "Wooble",
+      "summary": "Silver: all 1025 Pokémon, living worlds, WoobOS, plus Kanto Gear's second screen and NaviPlay. Add your own mods too.",
+      "version": "1.0.1",
+      "base": "silver",
+      "seal": "open",
+      "shell": "#aab3c4",
+      "finish": "holo",
+      "tags": [
+        "wooble",
+        "silver",
+        "gen 2",
+        "1025",
+        "dual screen",
+        "kanto gear",
+        "naviplay"
+      ],
+      "repo": "https://github.com/poooooby/wooble-carts",
+      "github": "poooooby/wooble-carts",
+      "automatic_version_check": true,
+      "mods": [
+        {
+          "id": "vivid_worlds_og",
+          "source": "github",
+          "repo": "poooooby/vivid-worlds-og",
+          "version": "1.3.3",
+          "sha256": "b2f50f0369dca3ae9a66c7edf5c96c102ae15d6f8bd3d07407f052a116123994"
+        },
+        {
+          "id": "national_dex_gen3",
+          "source": "github",
+          "repo": "poooooby/national_dex_gen3",
+          "version": "1.26.1",
+          "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343"
+        },
+        {
+          "id": "modern_spawns",
+          "source": "github",
+          "repo": "poooooby/g1r_modern_spawns",
+          "version": "0.23.0",
+          "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9"
+        },
+        {
+          "id": "woob_os",
+          "source": "github",
+          "repo": "poooooby/woob_os",
+          "version": "1.1.2",
+          "sha256": "13371c904fe1741682e75bc1a307458b081ec4e9236369c429ce97363943e807"
+        },
+        {
+          "id": "kanto_gear",
+          "source": "github",
+          "repo": "AverageConsumer/kanto-gear",
+          "version": "4.6.5",
+          "sha256": "5fe8e3b4ba0ba9dd4738baa3cb49d952074733576e6f5809957213bad0cd83fc"
+        },
+        {
+          "id": "play_nav",
+          "source": "github",
+          "repo": "poooooby/PlayNav",
+          "version": "1.3.2",
+          "sha256": "5e408fbcaa3cb21f5f90a18a47ea185b4589a19384905773a0275c259f0e9dc8"
+        },
+        {
+          "id": "gen3-hd-sprites",
+          "source": "github",
+          "repo": "poooooby/gen3-hd-sprites",
+          "version": "0.19.2",
+          "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f"
+        },
+        {
+          "id": "g9-battle-sprites-gen3",
+          "source": "github",
+          "repo": "poooooby/g9-battle-sprites-gen3",
+          "version": "1.13.0",
+          "sha256": "787f5531eb593c0a5fb47c49ddf709332030267a140edcc04deceb54e8a93d60"
+        },
+        {
+          "id": "cleaner_mod_options",
+          "source": "github",
+          "repo": "poooooby/cleaner-mod-options",
+          "version": "1.0.1",
+          "sha256": "6f7621fb721b9080ff84ebe1d1c54e3769909f5a31e6a7d5ebad2a28f103bd3f"
+        }
+      ],
+      "load_order": [
+        "vivid_worlds_og",
+        "national_dex_gen3",
+        "modern_spawns",
+        "woob_os",
+        "kanto_gear",
+        "play_nav",
+        "gen3-hd-sprites",
+        "g9-battle-sprites-gen3",
+        "cleaner_mod_options"
+      ],
+      "game_version": ">=0.4.18 <1.0.0",
+      "license": "MIT",
+      "thumbnail": "https://raw.githubusercontent.com/poooooby/wooble-carts/v1.0.1/carts/wooble_silver_ds/label.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/wooble-carts/HEAD/README.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "Wooble's carts 1.0.1",
+        "prerelease": false,
+        "published_at": "2026-12-21T13:19:20Z",
+        "zip": {
+          "name": "wooble_silver_ds-1.0.1.g1rcart",
+          "url": "https://github.com/poooooby/wooble-carts/releases/download/v1.0.1/wooble_silver_ds-1.0.1.g1rcart",
+          "size": 198895
+        }
+      },
+      "update_check": "ok",
+      "first_release": "2026-12-21T01:12:29Z",
+      "last_release": "2026-12-21T13:19:20Z",
+      "downloads": {
+        "total": 2,
+        "as_of": "2026-12-21T15:51:23.396Z"
+      }
+    },
+    {
+      "folder": "poooooby@wooble_yellow",
+      "id": "wooble_yellow",
+      "title": "Wooble's Yellow",
+      "author": "Wooble",
+      "summary": "Yellow: all 1025 Pokémon, living worlds, WoobOS and more. Add your own mods too.",
+      "version": "1.0.1",
+      "base": "yellow",
+      "seal": "open",
+      "shell": "#f2c230",
+      "tags": [
+        "wooble",
+        "yellow",
+        "gen 1",
+        "1025"
+      ],
+      "repo": "https://github.com/poooooby/wooble-carts",
+      "github": "poooooby/wooble-carts",
+      "automatic_version_check": true,
+      "mods": [
+        {
+          "id": "vivid_worlds_og",
+          "source": "github",
+          "repo": "poooooby/vivid-worlds-og",
+          "version": "1.3.3",
+          "sha256": "b2f50f0369dca3ae9a66c7edf5c96c102ae15d6f8bd3d07407f052a116123994"
+        },
+        {
+          "id": "national_dex_gen3",
+          "source": "github",
+          "repo": "poooooby/national_dex_gen3",
+          "version": "1.26.1",
+          "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343"
+        },
+        {
+          "id": "modern_spawns",
+          "source": "github",
+          "repo": "poooooby/g1r_modern_spawns",
+          "version": "0.23.0",
+          "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9"
+        },
+        {
+          "id": "woob_os",
+          "source": "github",
+          "repo": "poooooby/woob_os",
+          "version": "1.1.2",
+          "sha256": "13371c904fe1741682e75bc1a307458b081ec4e9236369c429ce97363943e807"
+        },
+        {
+          "id": "gen3-hd-sprites",
+          "source": "github",
+          "repo": "poooooby/gen3-hd-sprites",
+          "version": "0.19.2",
+          "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f"
+        },
+        {
+          "id": "g9-battle-sprites-gen3",
+          "source": "github",
+          "repo": "poooooby/g9-battle-sprites-gen3",
+          "version": "1.13.0",
+          "sha256": "787f5531eb593c0a5fb47c49ddf709332030267a140edcc04deceb54e8a93d60"
+        },
+        {
+          "id": "cleaner_mod_options",
+          "source": "github",
+          "repo": "poooooby/cleaner-mod-options",
+          "version": "1.0.1",
+          "sha256": "6f7621fb721b9080ff84ebe1d1c54e3769909f5a31e6a7d5ebad2a28f103bd3f"
+        }
+      ],
+      "load_order": [
+        "vivid_worlds_og",
+        "national_dex_gen3",
+        "modern_spawns",
+        "woob_os",
+        "gen3-hd-sprites",
+        "g9-battle-sprites-gen3",
+        "cleaner_mod_options"
+      ],
+      "game_version": ">=0.4.18 <1.0.0",
+      "license": "MIT",
+      "thumbnail": "https://raw.githubusercontent.com/poooooby/wooble-carts/v1.0.1/carts/wooble_yellow/label.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/wooble-carts/HEAD/README.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "Wooble's carts 1.0.1",
+        "prerelease": false,
+        "published_at": "2026-12-21T13:19:20Z",
+        "zip": {
+          "name": "wooble_yellow-1.0.1.g1rcart",
+          "url": "https://github.com/poooooby/wooble-carts/releases/download/v1.0.1/wooble_yellow-1.0.1.g1rcart",
+          "size": 348383
+        }
+      },
+      "update_check": "ok",
+      "first_release": "2026-12-21T01:12:29Z",
+      "last_release": "2026-12-21T13:19:20Z",
+      "downloads": {
+        "total": 2,
+        "as_of": "2026-12-21T15:51:23.396Z"
+      }
+    },
+    {
+      "folder": "poooooby@wooble_yellow_ds",
+      "id": "wooble_yellow_ds",
+      "title": "Wooble's Yellow (DS)",
+      "author": "Wooble",
+      "summary": "Yellow: all 1025 Pokémon, living worlds, WoobOS, plus Kanto Gear's second screen and NaviPlay. Add your own mods too.",
+      "version": "1.0.1",
+      "base": "yellow",
+      "seal": "open",
+      "shell": "#f2c230",
+      "finish": "holo",
+      "tags": [
+        "wooble",
+        "yellow",
+        "gen 1",
+        "1025",
+        "dual screen",
+        "kanto gear",
+        "naviplay"
+      ],
+      "repo": "https://github.com/poooooby/wooble-carts",
+      "github": "poooooby/wooble-carts",
+      "automatic_version_check": true,
+      "mods": [
+        {
+          "id": "vivid_worlds_og",
+          "source": "github",
+          "repo": "poooooby/vivid-worlds-og",
+          "version": "1.3.3",
+          "sha256": "b2f50f0369dca3ae9a66c7edf5c96c102ae15d6f8bd3d07407f052a116123994"
+        },
+        {
+          "id": "national_dex_gen3",
+          "source": "github",
+          "repo": "poooooby/national_dex_gen3",
+          "version": "1.26.1",
+          "sha256": "13e787737190444e1b12da4bb46c755cb7ee45b8ea9436a0bdd8fe640f54b343"
+        },
+        {
+          "id": "modern_spawns",
+          "source": "github",
+          "repo": "poooooby/g1r_modern_spawns",
+          "version": "0.23.0",
+          "sha256": "4f6d8e76ad49c078daa270423f025509d9967e00689d980026edb355aa4609f9"
+        },
+        {
+          "id": "woob_os",
+          "source": "github",
+          "repo": "poooooby/woob_os",
+          "version": "1.1.2",
+          "sha256": "13371c904fe1741682e75bc1a307458b081ec4e9236369c429ce97363943e807"
+        },
+        {
+          "id": "kanto_gear",
+          "source": "github",
+          "repo": "AverageConsumer/kanto-gear",
+          "version": "4.6.5",
+          "sha256": "5fe8e3b4ba0ba9dd4738baa3cb49d952074733576e6f5809957213bad0cd83fc"
+        },
+        {
+          "id": "play_nav",
+          "source": "github",
+          "repo": "poooooby/PlayNav",
+          "version": "1.3.2",
+          "sha256": "5e408fbcaa3cb21f5f90a18a47ea185b4589a19384905773a0275c259f0e9dc8"
+        },
+        {
+          "id": "gen3-hd-sprites",
+          "source": "github",
+          "repo": "poooooby/gen3-hd-sprites",
+          "version": "0.19.2",
+          "sha256": "315bdff3ef40e46dbd701d50faeb1dcddfe905528272f22582fba5c85093984f"
+        },
+        {
+          "id": "g9-battle-sprites-gen3",
+          "source": "github",
+          "repo": "poooooby/g9-battle-sprites-gen3",
+          "version": "1.13.0",
+          "sha256": "787f5531eb593c0a5fb47c49ddf709332030267a140edcc04deceb54e8a93d60"
+        },
+        {
+          "id": "cleaner_mod_options",
+          "source": "github",
+          "repo": "poooooby/cleaner-mod-options",
+          "version": "1.0.1",
+          "sha256": "6f7621fb721b9080ff84ebe1d1c54e3769909f5a31e6a7d5ebad2a28f103bd3f"
+        }
+      ],
+      "load_order": [
+        "vivid_worlds_og",
+        "national_dex_gen3",
+        "modern_spawns",
+        "woob_os",
+        "kanto_gear",
+        "play_nav",
+        "gen3-hd-sprites",
+        "g9-battle-sprites-gen3",
+        "cleaner_mod_options"
+      ],
+      "game_version": ">=0.4.18 <1.0.0",
+      "license": "MIT",
+      "thumbnail": "https://raw.githubusercontent.com/poooooby/wooble-carts/v1.0.1/carts/wooble_yellow_ds/label.png",
+      "description_url": "https://raw.githubusercontent.com/poooooby/wooble-carts/HEAD/README.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "Wooble's carts 1.0.1",
+        "prerelease": false,
+        "published_at": "2026-12-21T13:19:20Z",
+        "zip": {
+          "name": "wooble_yellow_ds-1.0.1.g1rcart",
+          "url": "https://github.com/poooooby/wooble-carts/releases/download/v1.0.1/wooble_yellow_ds-1.0.1.g1rcart",
+          "size": 330147
+        }
+      },
+      "update_check": "ok",
+      "first_release": "2026-12-21T01:12:29Z",
+      "last_release": "2026-12-21T13:19:20Z",
+      "downloads": {
+        "total": 2,
+        "as_of": "2026-12-21T15:51:23.396Z"
+      }
+    }
+  ]
 }

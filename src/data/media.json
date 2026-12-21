@@ -305,5 +305,106 @@
       "w": 512,
       "h": 512
     }
+  ],
+  "carts": [
+    {
+      "name": "red",
+      "kind": "image",
+      "alt": "Wooble's Red cart label",
+      "src": "/media/carts/red.webp",
+      "small": "/media/carts/red-sm.webp",
+      "w": 500,
+      "h": 441
+    },
+    {
+      "name": "blue",
+      "kind": "image",
+      "alt": "Wooble's Blue cart label",
+      "src": "/media/carts/blue.webp",
+      "small": "/media/carts/blue-sm.webp",
+      "w": 500,
+      "h": 441
+    },
+    {
+      "name": "yellow",
+      "kind": "image",
+      "alt": "Wooble's Yellow cart label",
+      "src": "/media/carts/yellow.webp",
+      "small": "/media/carts/yellow-sm.webp",
+      "w": 500,
+      "h": 441
+    },
+    {
+      "name": "gold",
+      "kind": "image",
+      "alt": "Wooble's Gold cart label",
+      "src": "/media/carts/gold.webp",
+      "small": "/media/carts/gold-sm.webp",
+      "w": 500,
+      "h": 441
+    },
+    {
+      "name": "silver",
+      "kind": "image",
+      "alt": "Wooble's Silver cart label",
+      "src": "/media/carts/silver.webp",
+      "small": "/media/carts/silver-sm.webp",
+      "w": 500,
+      "h": 441
+    },
+    {
+      "name": "crystal",
+      "kind": "image",
+      "alt": "Wooble's Crystal cart label",
+      "src": "/media/carts/crystal.webp",
+      "small": "/media/carts/crystal-sm.webp",
+      "w": 500,
+      "h": 441
+    },
+    {
+      "name": "firered",
+      "kind": "image",
+      "alt": "Wooble's FireRed cart label",
+      "src": "/media/carts/firered.webp",
+      "small": "/media/carts/firered-sm.webp",
+      "w": 887,
+      "h": 444
+    },
+    {
+      "name": "leafgreen",
+      "kind": "image",
+      "alt": "Wooble's LeafGreen cart label",
+      "src": "/media/carts/leafgreen.webp",
+      "small": "/media/carts/leafgreen-sm.webp",
+      "w": 887,
+      "h": 444
+    },
+    {
+      "name": "ruby",
+      "kind": "image",
+      "alt": "Wooble's Ruby cart label",
+      "src": "/media/carts/ruby.webp",
+      "small": "/media/carts/ruby-sm.webp",
+      "w": 887,
+      "h": 444
+    },
+    {
+      "name": "sapphire",
+      "kind": "image",
+      "alt": "Wooble's Sapphire cart label",
+      "src": "/media/carts/sapphire.webp",
+      "small": "/media/carts/sapphire-sm.webp",
+      "w": 887,
+      "h": 444
+    },
+    {
+      "name": "emerald",
+      "kind": "image",
+      "alt": "Wooble's Emerald cart label",
+      "src": "/media/carts/emerald.webp",
+      "small": "/media/carts/emerald-sm.webp",
+      "w": 798,
+      "h": 399
+    }
   ]
 }

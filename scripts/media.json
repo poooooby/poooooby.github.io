@@ -84,6 +84,22 @@
       "items": [
         { "name": "thumb", "src": "https://poooooby.github.io/wooble-mod-index/thumbs/cleaner_mod_options.png", "alt": "Cleaner Mod Options" }
       ]
+    },
+    "carts": {
+      "repo": "poooooby/wooble-carts",
+      "items": [
+        { "name": "red", "src": "carts/wooble_red/label.png", "alt": "Wooble's Red cart label" },
+        { "name": "blue", "src": "carts/wooble_blue/label.png", "alt": "Wooble's Blue cart label" },
+        { "name": "yellow", "src": "carts/wooble_yellow/label.png", "alt": "Wooble's Yellow cart label" },
+        { "name": "gold", "src": "carts/wooble_gold/label.png", "alt": "Wooble's Gold cart label" },
+        { "name": "silver", "src": "carts/wooble_silver/label.png", "alt": "Wooble's Silver cart label" },
+        { "name": "crystal", "src": "carts/wooble_crystal/label.png", "alt": "Wooble's Crystal cart label" },
+        { "name": "firered", "src": "carts/wooble_firered/label.png", "alt": "Wooble's FireRed cart label" },
+        { "name": "leafgreen", "src": "carts/wooble_leafgreen/label.png", "alt": "Wooble's LeafGreen cart label" },
+        { "name": "ruby", "src": "carts/wooble_ruby/label.png", "alt": "Wooble's Ruby cart label" },
+        { "name": "sapphire", "src": "carts/wooble_sapphire/label.png", "alt": "Wooble's Sapphire cart label" },
+        { "name": "emerald", "src": "carts/wooble_emerald/label.png", "alt": "Wooble's Emerald cart label" }
+      ]
     }
   }
 }

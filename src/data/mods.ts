@@ -138,7 +138,15 @@ type FeedMod = {
   first_release?: string;
   downloads?: { total: number; as_of: string };
 };
-type Feed = { generated_at: string; mods: FeedMod[] };
+type FeedCart = {
+  id: string;
+  base: string;
+  version: string;
+  mods: { id: string }[];
+  latest?: { published_at: string; zip?: { url: string } };
+  downloads?: { total: number };
+};
+type Feed = { generated_at: string; mods: FeedMod[]; carts?: FeedCart[] };
 
 async function loadFeed(): Promise<Feed> {
   try {
@@ -176,6 +184,41 @@ function gamesOf(list: string[]): Game[] {
   if (list.includes("all")) return GAMES;
   const gens = new Set(list.map((g) => Number(g.replace("gen", ""))));
   return GAMES.filter((g) => gens.has(g.gen));
+}
+
+// Wooble's carts: one per game, a standard cart and a (DS) one, from the same feed.
+export const CARTS_REPO = "poooooby/wooble-carts";
+
+export type Cart = {
+  game: Game;
+  label?: Media;
+  standard?: string; // download link
+  ds?: string;
+  mods: number; // how many mods the standard cart brings
+};
+
+function cartsOf(feed: Feed) {
+  const rows = feed.carts ?? [];
+  const labels = (media as Record<string, Media[]>).carts ?? [];
+  const carts: Cart[] = GAMES.map((game) => {
+    const std = rows.find((c) => c.base === game.id && !c.id.endsWith("_ds"));
+    const ds = rows.find((c) => c.base === game.id && c.id.endsWith("_ds"));
+    return {
+      game,
+      label: labels.find((m) => m.name === game.id),
+      standard: std?.latest?.zip?.url,
+      ds: ds?.latest?.zip?.url,
+      mods: std?.mods.length ?? 0,
+    };
+  }).filter((c) => c.standard || c.ds);
+  return {
+    carts,
+    count: rows.length,
+    version: rows[0]?.version,
+    updated: rows[0]?.latest?.published_at,
+    downloads: rows.reduce((n, c) => n + (c.downloads?.total ?? 0), 0),
+    banner: labels.find((m) => m.name === "banner"),
+  };
 }
 
 export async function loadMods() {
@@ -223,6 +266,7 @@ export async function loadMods() {
     suite,
     more,
     all,
+    carts: cartsOf(feed),
     asOf: feed.generated_at,
     downloads: all.reduce((n, m) => n + m.downloads, 0),
   };

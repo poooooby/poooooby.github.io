@@ -3,9 +3,9 @@ import Base from "../layouts/Base.astro";
 import MediaFrame from "../components/MediaFrame.astro";
 import GameDots from "../components/GameDots.astro";
 import ModMeta from "../components/ModMeta.astro";
-import { GAMES, loadMods, type Media } from "../data/mods";
+import { CARTS_REPO, GAMES, loadMods, type Cart, type Media } from "../data/mods";
 
-const { suite, more, all, asOf, downloads } = await loadMods();
+const { suite, more, all, carts, asOf, downloads } = await loadMods();
 
 // The hero's wall: every mod's pictures, dealt round-robin into three columns.
 const wall: Media[] = [];
@@ -33,6 +33,12 @@ const BENTO: Record<string, string> = {
   vivid_worlds_og: "b-wide",
 };
 const INDEX = "poooooby/wooble-mod-index";
+
+// The carts sit on two shelves: Game Boy labels, then Game Boy Advance ones.
+const shelves: { kind: string; label: string; carts: Cart[] }[] = [
+  { kind: "gb", label: "Red to Crystal", carts: carts.carts.filter((c) => c.game.gen < 3) },
+  { kind: "gba", label: "FireRed to Emerald", carts: carts.carts.filter((c) => c.game.gen === 3) },
+].filter((s) => s.carts.length);
 ---
 <Base
   title="Wooble Mods"
@@ -51,6 +57,7 @@ const INDEX = "poooooby/wooble-mod-index";
       <nav class="nav" aria-label="Sections">
         <a href="#suite">The Suite</a>
         <a href="#more">More mods</a>
+        {shelves.length > 0 && <a href="#carts">Carts</a>}
         <a href="#web">On the web</a>
         <a class="nav-cta" href="#start">Get them</a>
       </nav>
@@ -216,6 +223,69 @@ const INDEX = "poooooby/wooble-mod-index";
       </div>
     </section>
 
+    <!-- Carts -->
+    {
+      shelves.length > 0 && (
+        <section class="cartsec" id="carts">
+          <div class="wrap">
+            <header class="section-head" data-reveal>
+              <p class="eyebrow">WOOBLE'S CARTS</p>
+              <h2>Every mod, one cart.</h2>
+              <p class="section-lede">
+                A cart for every game, with the whole Wooble lineup set up and in the right order. Drag it onto
+                the Gen1Recomp launcher, install its mods, and play.
+              </p>
+            </header>
+
+            <ul class="cart-facts" data-reveal>
+              <li><b>Standard or (DS).</b> The DS cart adds Kanto Gear and NaviPlay for a second screen.</li>
+              <li><b>Open.</b> Switch on any other mod and it loads after the cart's own.</li>
+              <li><b>Saves of its own.</b> Trying a cart never touches your other playthroughs.</li>
+              <li><b>Always current.</b> A mod's new release reaches the carts within a day.</li>
+            </ul>
+
+            {shelves.map((shelf) => (
+              <div class:list={["shelf", shelf.kind]} role="list" aria-label={shelf.label}>
+                {shelf.carts.map((c, i) => (
+                  <article class="cart" role="listitem" style={`--c:${c.game.color}; --d:${(i % 6) * 50}ms`} data-reveal data-glow>
+                    {c.label && (
+                      <div class="cart-label">
+                        <img src={c.label.small} alt={c.label.alt} width={c.label.w} height={c.label.h} loading="lazy" decoding="async" />
+                      </div>
+                    )}
+                    <div class="cart-body">
+                      <h3>{c.game.name}</h3>
+                      {c.mods > 0 && <p class="cart-n">{c.mods} mods</p>}
+                      <div class="cart-dl">
+                        {c.standard && (
+                          <a class="btn btn-solid btn-sm" href={c.standard} style={`--accent:${c.game.color}`} aria-label={`Download Wooble's ${c.game.name}`}>
+                            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m0 0 3.5-3.5M8 10 4.5 6.5M3 13h10" /></svg>
+                            Cart
+                          </a>
+                        )}
+                        {c.ds && (
+                          <a class="btn btn-ghost btn-sm" href={c.ds} aria-label={`Download Wooble's ${c.game.name} (DS)`}>
+                            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m0 0 3.5-3.5M8 10 4.5 6.5M3 13h10" /></svg>
+                            DS
+                          </a>
+                        )}
+                      </div>
+                    </div>
+                  </article>
+                ))}
+              </div>
+            ))}
+
+            <p class="aside" data-reveal>
+              Needs Gen1Recomp 0.4.18 or newer and your own copy of each game.
+              {carts.version && <> Version {carts.version}{carts.downloads > 0 && <>, {carts.downloads.toLocaleString("en-US")} downloads</>}.</>}
+              {" "}<a href={`https://github.com/${CARTS_REPO}`}>What each cart holds</a>.
+            </p>
+          </div>
+        </section>
+      )
+    }
+
     <!-- Web tools -->
     <section class="web" id="web">
       <div class="wrap">
@@ -280,6 +350,7 @@ const INDEX = "poooooby/wooble-mod-index";
           </li>
         </ol>
         <p class="aside" data-reveal>Prefer a file? Every mod above has a <b>Download</b> button: in the game, use <b>MODS → Import mod .zip</b>.</p>
+        {shelves.length > 0 && <p class="aside" data-reveal>Want them all at once? Grab the <a href="#carts">cart for your game</a> and drag it onto the launcher.</p>}
       </div>
     </section>
   </main>

@@ -495,6 +495,7 @@ h3 {
 
 .suite,
 .more,
+.cartsec,
 .web,
 .start {
   padding-block: clamp(80px, 12vw, 140px) 0;
@@ -831,6 +832,99 @@ h3 {
   grid-column: span 2;
 }
 
+/* ---------- Carts ---------- */
+
+.cart-facts {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 36px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.cart-facts li {
+  min-width: 0;
+  padding-left: 14px;
+  border-left: 2px solid var(--line2);
+}
+.cart-facts b {
+  color: var(--ink);
+  display: block;
+}
+.shelf {
+  display: grid;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+.shelf.gb {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+.shelf.gba {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+.cart {
+  --accent: var(--c);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--c);
+  background: linear-gradient(180deg, var(--panel), var(--bg2));
+  overflow: hidden;
+  isolation: isolate;
+  transition: transform 0.35s var(--ease), border-color 0.3s;
+}
+.cart:hover {
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--c) 55%, var(--line));
+}
+.cart-label {
+  padding: 12px 12px 0;
+}
+.cart-label img {
+  width: 100%;
+  border-radius: 6px;
+  transition: transform 0.6s var(--ease);
+}
+.cart:hover .cart-label img {
+  transform: scale(1.03);
+}
+.cart-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 12px 12px 14px;
+}
+.cart h3 {
+  font-size: 1.05rem;
+}
+.cart-n {
+  margin: 2px 0 0;
+  color: var(--dim);
+  font-size: 0.8rem;
+}
+.cart-dl {
+  margin-top: auto;
+  padding-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.cart-dl .btn {
+  flex: 1 1 auto;
+  justify-content: center;
+}
+.cart[data-reveal].in {
+  transition:
+    opacity 0.8s var(--ease) var(--d, 0ms),
+    transform 0.35s var(--ease),
+    border-color 0.3s;
+}
+
 /* ---------- On the web ---------- */
 
 .web-grid {
@@ -1136,6 +1230,15 @@ h3 {
   .steps {
     grid-template-columns: minmax(0, 1fr);
   }
+  .cart-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .shelf.gb {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .shelf.gba {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 640px) {
@@ -1166,6 +1269,12 @@ h3 {
   }
   .stat {
     padding: 20px 16px;
+  }
+  .cart-facts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .shelf.gb {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
